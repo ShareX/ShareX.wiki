@@ -1,0 +1,83 @@
+# How to use Custom Uploader?
+
+## Request type
+
+For image uploader and file uploader `POST` request type is required along with the `File form name`.
+
+For text uploader and URL shortener, if you are using `GET` request type or `POST` request type with empty `File form name` then you need to have at least one argument which has `%input` or `$input$` for supply text or URL to host. When doing request `%input` or `$input$` text will be automatically replaced with text or URL depending on what uploader type you using.
+
+When using `GET` request type arguments will be appended to URL in background like this:
+
+`http://getsharex.com/upload.php?name=value&name2=value2`
+
+## Request URL
+
+Example: `http://getsharex.com/upload.php`
+
+## File form name
+
+This field can be only used when `Request type` is `POST`.
+
+In HTML check input tag and name attribute to find `File form name`. For example in this HTML code `File form name` is `file_image`:
+
+`<input type="file" name="file_image">`
+
+## Arguments
+
+Left column is for argument name, right column for argument value.
+
+You can use dynamic values like `%mo` to get current month etc.
+
+There is one special value specific to `GET` request type; it is `%input` or `$input$` which will be replaced with text or URL.
+
+Example argument for text uploader (URL shortener works in a similar way):
+
+Name | Value
+--- | ---
+text | $input$
+language | csharp
+
+## Response type
+
+If URL textbox is empty then `Response text` or `Redirection URL` will be automatically used.
+
+## Regex from response & URL sections
+
+You can use [Regular expression](https://en.wikipedia.org/wiki/Regular_expression) to parse response text and use these in URL sections. If response text only contains URL, then you can make URL sections blank and don't need to use regex.
+
+In URL section, to be able to use regex results you must use this syntax:
+
+`$n$` this syntax means from `Regex from response` list get index (index means order in list) `n` result which means `n` must be number and first item in list is 1.
+
+Example: `$1$` means get first regex result from list.
+
+You can also get group results from regex using this syntax:
+
+`$n,name$` this syntax means from `Regex from response` list get index `n` result with `name` group. Group name can be index or text.
+
+Example: `$2,3$` means second regex in list and third group in regex result.
+
+Example 2: `$1,thumbnail$` this code means first regex in list and `thumbnail` named group in regex result.
+
+For example if we have this [JSON](https://en.wikipedia.org/wiki/JSON) response:
+
+```json
+{
+    "server": 41,
+    "image_size": "150x200",
+    "filename": "1564561651.jpg",
+    "file_size": 52687
+}
+```
+
+You can use two regex (first regex using named group, second regex using numbered group):
+
+`"server": (?<serverid>\d+)`
+
+`"filename": "(.+)"`
+
+In URL textbox, use this syntax: `http://getsharex.com/server/$1,serverid$/image/$2,1$`
+
+Result is: `http://getsharex.com/server/41/image/1564561651.jpg`
+
+You can find more custom uploader examples in here: [[Custom Uploader examples]]
