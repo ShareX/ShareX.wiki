@@ -1,5 +1,3 @@
-# How to upload images to Dropbox?
-
 ## 1. Set image uploader destination to dropbox.com
 
 Destinations -> Image uploader -> File uploader -> dropbox.com
