@@ -49,15 +49,15 @@ In URL section, to be able to use regex results you must use this syntax:
 
 `$n$` this syntax means from `Regex from response` list get index (index means order in list) `n` result which means `n` must be number and first item in list is 1.
 
-Example: `$1$` means get first regex result from list.
+**Example:** `$1$` means get first regex result from list.
 
 You can also get group results from regex using this syntax:
 
 `$n,name$` this syntax means from `Regex from response` list get index `n` result with `name` group. Group name can be index or text.
 
-Example: `$2,3$` means second regex in list and third group in regex result.
+**Example:** `$2,3$` means second regex in list and third group in regex result.
 
-Example 2: `$1,thumbnail$` this code means first regex in list and `thumbnail` named group in regex result.
+**Example 2:** `$1,thumbnail$` this code means first regex in list and `thumbnail` named group in regex result.
 
 For example if we have this [JSON](https://en.wikipedia.org/wiki/JSON) response:
 
@@ -80,4 +80,4 @@ In URL textbox, use this syntax: `http://getsharex.com/server/$1,serverid$/image
 
 Result is: `http://getsharex.com/server/41/image/1564561651.jpg`
 
-You can find more custom uploader examples in here: [[Custom Uploader examples]]
+**You can find more custom uploader examples in here:** [[Custom Uploader examples]]
