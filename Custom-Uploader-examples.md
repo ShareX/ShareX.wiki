@@ -1,0 +1,147 @@
+These example custom uploader codes can be useful to learn how to use [[Custom Uploader]].
+
+You can copy [JSON](https://en.wikipedia.org/wiki/JSON) code from here and press "Import -> From clipboard" button in "Custom uploaders" tab to import them.
+
+### imgur.com
+
+```json
+{
+  "Name": "imgur.com",
+  "RequestType": "POST",
+  "RequestURL": "http://imgur.com/upload",
+  "FileFormName": "Filedata",
+  "Arguments": {},
+  "ResponseType": "Text",
+  "RegexList": [
+    "\"hash\":\"(.+?)\""
+  ],
+  "URL": "http://imgur.com/$1,1$",
+  "ThumbnailURL": "",
+  "DeletionURL": ""
+}
+```
+
+### bpaste.net
+
+```json
+{
+  "Name": "bpaste.net",
+  "RequestType": "POST",
+  "RequestURL": "http://bpaste.net/",
+  "FileFormName": "",
+  "Arguments": {
+    "code": "$input$",
+    "language": "text",
+    "private": "on"
+  },
+  "ResponseType": "RedirectionURL",
+  "RegexList": [],
+  "URL": "",
+  "ThumbnailURL": "",
+  "DeletionURL": ""
+}
+```
+
+### tinyurl.com
+
+```json
+{
+  "Name": "tinyurl.com",
+  "RequestType": "GET",
+  "RequestURL": "http://tinyurl.com/create.php",
+  "FileFormName": "",
+  "Arguments": {
+    "url": "$input$"
+  },
+  "ResponseType": "Text",
+  "RegexList": [
+    "<blockquote><b>(http://.+?)</b><div"
+  ],
+  "URL": "$1,1$",
+  "ThumbnailURL": "",
+  "DeletionURL": ""
+}
+```
+
+### pomf.se
+
+```json
+{
+  "Name": "pomf.se",
+  "RequestType": "POST",
+  "RequestURL": "http://pomf.se/upload.php",
+  "FileFormName": "files[]",
+  "Arguments": {},
+  "ResponseType": "Text",
+  "RegexList": [
+    "\"url\":\"(.+?)\""
+  ],
+  "URL": "http://a.pomf.se/$1,1$",
+  "ThumbnailURL": "",
+  "DeletionURL": ""
+}
+```
+
+### hizliresim.com
+
+```json
+{
+  "Name": "hizliresim.com",
+  "RequestType": "POST",
+  "RequestURL": "http://hizliresim.com/upload.php",
+  "FileFormName": "local_files[]",
+  "Arguments": {},
+  "ResponseType": "Text",
+  "RegexList": [
+    "\\[img\\](?<url>.+)\\[/img\\]\\[/url\\]\">"
+  ],
+  "URL": "$1,url$",
+  "ThumbnailURL": "",
+  "DeletionURL": ""
+}
+```
+
+### cubeupload.com Anonymous
+
+```json
+{
+  "Name": "cubeupload.com Anonymous",
+  "RequestType": "POST",
+  "RequestURL": "http://cubeupload.com/upload_json.php",
+  "FileFormName": "fileinput[0]",
+  "Arguments": {
+    "userHash": "false",
+    "userID": "false"
+  },
+  "ResponseType": "Text",
+  "RegexList": [
+    "\"file_name\":\"(.+?)\""
+  ],
+  "URL": "http://i.cubeupload.com/$1,1$",
+  "ThumbnailURL": "http://i.cubeupload.com/t/$1,1$",
+  "DeletionURL": ""
+}
+```
+
+### cubeupload.com User
+
+```json
+{
+  "Name": "cubeupload.com User",
+  "RequestType": "POST",
+  "RequestURL": "http://cubeupload.com/upload_json.php",
+  "FileFormName": "fileinput[0]",
+  "Arguments": {
+    "userHash": "Your user hash here",
+    "userID": "Your user ID here"
+  },
+  "ResponseType": "Text",
+  "RegexList": [
+    "\"file_name\":\"(.+?)\"",
+    "\"user_name\":\"(.+?)\""
+  ],
+  "URL": "http://u.cubeupload.com/$2,1$/$1,1$",
+  "ThumbnailURL": "http://u.cubeupload.com/$2,1$/t/$1,1$",
+  "DeletionURL": ""
+}
+```
