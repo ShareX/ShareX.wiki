@@ -1,6 +1,6 @@
-# How to use Custom Uploader?
+## How to use Custom Uploader?
 
-## Request type
+### Request type
 
 For image uploader and file uploader `POST` request type is required along with the `File form name`.
 
@@ -10,11 +10,11 @@ When using `GET` request type arguments will be appended to URL in background li
 
 `http://getsharex.com/upload.php?name=value&name2=value2`
 
-## Request URL
+### Request URL
 
 Example: `http://getsharex.com/upload.php`
 
-## File form name
+### File form name
 
 This field can be only used when `Request type` is `POST`.
 
@@ -22,7 +22,7 @@ In HTML check input tag and name attribute to find `File form name`. For example
 
 `<input type="file" name="file_image">`
 
-## Arguments
+### Arguments
 
 Left column is for argument name, right column for argument value.
 
@@ -37,11 +37,11 @@ Name | Value
 text | $input$
 language | csharp
 
-## Response type
+### Response type
 
 If URL textbox is empty then `Response text` or `Redirection URL` will be automatically used.
 
-## Regex from response & URL sections
+### Regex from response & URL sections
 
 You can use [Regular expression](https://en.wikipedia.org/wiki/Regular_expression) to parse response text and use these in URL sections. If response text only contains URL, then you can make URL sections blank and don't need to use regex.
 
