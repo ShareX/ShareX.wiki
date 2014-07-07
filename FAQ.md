@@ -6,7 +6,7 @@ The reason why "Application settings" and "Task settings" windows are separate i
 
 A "Task" is created for every action (uploading, URL shortening, etc.), every task stores its own "Task settings" and appears in the main window list.
 
-"Task settings" in the main window are default task settings and are inherited when crating a new hotkey. So if you want to change a setting for a single hotkey, you can override it.
+"Task settings" in the main window are default task settings and are inherited when creating a new hotkey. So if you want to change a setting for a single hotkey, you can override it.
 
 You can find a list of created hotkeys in "Workflows" menu, that way you can run your custom tasks without using hotkeys.
 
