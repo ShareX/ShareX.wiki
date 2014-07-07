@@ -2,13 +2,13 @@
 
 #### What is the difference between "Application settings" and "Task settings"?
 
-Reason why "Application settings" and "Task settings" windows are separate is because "Task settings" window also used when creating hotkey, so each hotkey can have different "Task settings". That way you can customize "Task settings" per hotkey. "Application settings" is general settings and can't be specific to hotkey.
+The reason why "Application settings" and "Task settings" windows are separate is because "Task settings" window is also used when creating hotkeys, so that each hotkey can have different "Task settings". "Application settings" are general settings which can't be specific to a hotkey.
 
-In ShareX "Task" means, example every time you start job (uploading, URL shortening etc.) one entry shows up in main window list and these entries called "Task" and stores its own "Task settings".
+A "Task" is created for every action (uploading, URL shortening, etc.), every task stores its own "Task settings" and appears in the main window list.
 
-"Task settings" button in main window is default task settings and it is inherited when you create new hotkey. So by default hotkeys using default task settings but if you want, you can override it to use custom task settings.
+"Task settings" in the main window are default task settings and are inherited when crating a new hotkey. So if you want to change a setting for a single hotkey, you can override it.
 
-You can find list of created hotkeys in "Workflows" menu, that way you can run your custom tasks without using hotkey.
+You can find a list of created hotkeys in "Workflows" menu, that way you can run your custom tasks without using hotkeys.
 
 ***
 
