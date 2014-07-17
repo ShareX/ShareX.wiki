@@ -70,4 +70,11 @@ public class UploadersConfig : SettingsBase<UploadersConfig>
 }
 ```
 
-Your uploader will be useable in ShareX now.
+If config need to be set by user then in UploadersLib/Forms/UploadersConfigForm.cs form create new tab for your uploader. You can use `Config` variable for reach your uploader settings.
+
+```
+private void txtAmazonS3AccessKey_TextChanged(object sender, EventArgs e)
+{
+    Config.AmazonS3Settings.AccessKeyID = txtAmazonS3AccessKey.Text;
+}
+```
