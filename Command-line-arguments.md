@@ -2,10 +2,6 @@
 
 Uploads file.
 
-### -clipboardupload
-
-Performs clipboard upload as soon as ShareX opens.
-
 ### -multi or -m
 
 Allows ShareX to load multiple instances. By default it is not possible to open more than one instance of ShareX.
@@ -21,3 +17,15 @@ ShareX will open with default settings and won't save any settings (ApplicationC
 ### -silent or -s
 
 Loads ShareX to tray without showing the main window.
+
+### -clipboardupload
+
+Performs clipboard upload as soon as ShareX opens.
+
+### Using hotkey actions
+
+In ShareX 9.3.0 you can use any hotkey actions as command line argument.
+
+Example: `-ClipboardUpload`, `-RectangleRegion`, `-ScreenColorPicker` etc.
+
+You can find full list of hotkey actions from `enum HotkeyType` in [here](https://github.com/ShareX/ShareX/blob/master/ShareX/Enums.cs).
