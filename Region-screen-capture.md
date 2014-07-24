@@ -44,4 +44,4 @@ Following instructions will presume quick crop setting is disabled.
 
 * `Rectangle (Light)` is designed to be fast as possible for slow computers but still peoples can prefer it even with fast computers too because it is more simple.
 
-* `Rectangle (Annotate)` is using `Rectangle (Light)` as base and allows to draw on screen with pencil. Pressing `Shift` key will enable drawing mode.
+* `Rectangle (Annotate)` is using `Rectangle (Light)` as base and allows to draw on screen with pencil. Pressing `Ctrl` key will enable drawing mode.
