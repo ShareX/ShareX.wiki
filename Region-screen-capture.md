@@ -37,6 +37,7 @@ Following instructions will presume quick crop setting is disabled.
 * `I` key toggles coordinate and size information visibility
 * `M` key toggles magnifier visibility
 * `C` key toggles screen wide crosshair visibility
+* `Ctrl + C` copies position and size info of selected region to clipboard
 
 ### What is difference of rectangle captures in capture menu?
 
