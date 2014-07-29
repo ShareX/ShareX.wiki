@@ -145,3 +145,25 @@ You can copy [JSON](https://en.wikipedia.org/wiki/JSON) code from here and press
   "DeletionURL": ""
 }
 ```
+
+###Puush.me with API Key
+
+```json
+{
+  "Name": "Puush",
+  "RequestType": "POST",
+  "RequestURL": "https://puush.me/api/up",
+  "FileFormName": "f",
+  "Arguments": {
+    "k": "YOUR API KEY HERE",
+    "z": "poop"
+  },
+  "ResponseType": "Text",
+  "RegexList": [
+    "(?<=,)(.*)(?=,.*,)"
+  ],
+  "URL": "$1$",
+  "ThumbnailURL": "",
+  "DeletionURL": ""
+}
+```
