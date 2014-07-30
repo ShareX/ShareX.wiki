@@ -1,12 +1,12 @@
 ##Code formatting
 
-We are using [CodeMaid](http://www.codemaid.net/) for code formatting. You can import our project settings from [here](https://github.com/ShareX/ShareX/blob/master/CodeMaid.settings). When you press Ctrl + S to save current file, it will automatically format codes before saving.
+We are using [CodeMaid](http://www.codemaid.net/) for code formatting. You can import our project settings from [here](https://github.com/ShareX/ShareX/blob/master/CodeMaid.settings). When you press **Ctrl + S** to save current file, it will automatically format codes before saving.
 
-##How to create uploader
+##How to create a new uploader
 
-Best way to understand how to make uploader is checking example uploader classes and doing right click "Find All References" in class name etc. There is many example uploaders and you can probably copy paste majority of codes from them and understand how things works.
+Best way to understand how to make a new uploader is by going through existing uploader classes and doing right click "Find All References" in class name etc. There are many example uploaders and you can probably copy paste majority of codes from them and understand how things works.
 
-In UploadersLib project create uploader class file in folder according to uploader type (ImageUploaders, TextUploaders, FileUploaders, URLShorteners). And inherit uploader according to uploader type again (ImageUploader, TextUploader, FileUploader, URLShortener).
+In UploadersLib project, create a new uploader class file in the folder according to uploader type (ImageUploaders, TextUploaders, FileUploaders, URLShorteners). Inherit uploader according to uploader type (ImageUploader, TextUploader, FileUploader, URLShortener).
 
 ```
 namespace UploadersLib.FileUploaders
@@ -40,7 +40,7 @@ public enum FileDestination
 }
 ```
 
-In ShareX/UploadTask.cs have these methods to do upload: UploadImage, UploadText, UploadFile, ShortenURL, ShareURL. Inside this methods have switch(destination enum) statement and you need to create instance of your uploader there.
+In ShareX/UploadTask.cs have these methods to do upload: UploadImage, UploadText, UploadFile, ShortenURL, ShareURL. Inside these methods have switch(destination enum) statement and you need to create instance of your uploader there.
 
 ```
 switch (fileDestination)
@@ -53,7 +53,7 @@ switch (fileDestination)
 }
 ```
 
-You can store uploader settings in UploadersLib/UploadersConfig.cs which is accessible with `Program.UploadersConfig.YourSettingName` in ShareX project.
+You can store uploader settings in UploadersLib/UploadersConfig.cs which is accessible with `Program.UploadersConfig.YourSettingName` in ShareX project. ShareX will do this automatically for every uploader. You do not have to add any additional code here. 
 
 ```
 public class UploadersConfig : SettingsBase<UploadersConfig>
