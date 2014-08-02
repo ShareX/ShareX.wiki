@@ -1,6 +1,6 @@
 ##Code formatting
 
-We are using [CodeMaid](http://www.codemaid.net/) for code formatting. You can import our project settings from [here](https://github.com/ShareX/ShareX/blob/master/CodeMaid.settings). When you press **Ctrl + S** to save current file, it will automatically format codes before saving.
+We are using [CodeMaid](http://www.codemaid.net/) for code formatting. You can import our project settings from [here](https://github.com/ShareX/ShareX/blob/master/CodeMaid.settings). When you press ``Ctrl + S`` to save current file, it will automatically format codes before saving.
 
 ##How to create a new uploader
 
@@ -53,7 +53,7 @@ switch (fileDestination)
 }
 ```
 
-You can store uploader settings in UploadersLib/UploadersConfig.cs which is accessible with `Program.UploadersConfig.YourSettingName` in ShareX project. ShareX will do this automatically for every uploader. You do not have to add any additional code here. 
+You can store uploader settings in UploadersLib/UploadersConfig.cs which is accessible with `Program.UploadersConfig.YourSettingName` in ShareX project.
 
 ```
 public class UploadersConfig : SettingsBase<UploadersConfig>
