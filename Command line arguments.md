@@ -18,10 +18,6 @@ ShareX will open with default settings and won't save any settings (ApplicationC
 
 Loads ShareX to tray without showing the main window.
 
-### -clipboardupload
-
-Performs clipboard upload as soon as ShareX opens.
-
 ### Using hotkey actions
 
 You can use any hotkey actions as command line argument.
