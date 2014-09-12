@@ -4,7 +4,7 @@
 
 For image uploader and file uploader `POST` request type is required along with the `File form name`.
 
-For text uploader and URL shortener, if you are using `GET` request type or `POST` request type with empty `File form name` then you need to have at least one argument which has `%input` or `$input$` for supply text or URL to host. When doing request `%input` or `$input$` text will be automatically replaced with text or URL depending on what uploader type you using.
+For text uploader and URL shortener, if you are using `GET` request type or `POST` request type with empty `File form name` then you need to have at least one argument which has `$input$` for supply text or URL to host. When doing request `$input$` text will be automatically replaced with text or URL depending on what uploader type you using.
 
 When using `GET` request type arguments will be appended to URL in background like this:
 
@@ -28,7 +28,7 @@ Left column is for argument name, right column for argument value.
 
 You can use dynamic values like `%mo` to get current month etc.
 
-There is one special value specific to `GET` request type; it is `%input` or `$input$` which will be replaced with text or URL.
+There is one special value specific to `GET` request type; it is `$input$` which will be replaced with text or URL.
 
 Example argument for text uploader (URL shortener works in a similar way):
 
