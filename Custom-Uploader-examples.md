@@ -27,12 +27,12 @@ You can copy [JSON](https://en.wikipedia.org/wiki/JSON) code from here and press
 {
   "Name": "bpaste.net",
   "RequestType": "POST",
-  "RequestURL": "http://bpaste.net/",
+  "RequestURL": "https://bpaste.net/",
   "FileFormName": "",
   "Arguments": {
     "code": "$input$",
-    "language": "text",
-    "private": "on"
+    "lexer": "text",
+    "expiry": "never"
   },
   "ResponseType": "RedirectionURL",
   "RegexList": [],
