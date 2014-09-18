@@ -167,3 +167,21 @@ You can copy [JSON](https://en.wikipedia.org/wiki/JSON) code from here and press
   "DeletionURL": ""
 }
 ```
+
+```json
+{
+  "Name": "dpaste.com",
+  "RequestType": "POST",
+  "RequestURL": "http://dpaste.com/api/v2/",
+  "FileFormName": "",
+  "Arguments": {
+    "content": "$input$",
+    "expiry_days": "365"
+  },
+  "ResponseType": "RedirectionURL",
+  "RegexList": [],
+  "URL": "",
+  "ThumbnailURL": "",
+  "DeletionURL": ""
+}
+```
