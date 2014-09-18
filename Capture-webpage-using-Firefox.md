@@ -1,4 +1,4 @@
-## How to capture webpage using Firefox
+## How to capture webpage using Firefox?
 
 * In Firefox press `Shift + F2` which will open Firefox developer toolbar.
 
