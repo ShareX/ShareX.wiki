@@ -146,27 +146,29 @@ You can copy [JSON](https://en.wikipedia.org/wiki/JSON) code from here and press
 }
 ```
 
-###Puush.me with API Key
+### puush.me
 
 ```json
 {
-  "Name": "Puush",
+  "Name": "puush.me",
   "RequestType": "POST",
   "RequestURL": "https://puush.me/api/up",
   "FileFormName": "f",
   "Arguments": {
-    "k": "YOUR API KEY HERE",
+    "k": "YOUR API KEY",
     "z": "poop"
   },
   "ResponseType": "Text",
   "RegexList": [
-    "(?<=,)(.*)(?=,.*,)"
+    "(?<=,)(.+?)(?=,)"
   ],
   "URL": "$1$",
   "ThumbnailURL": "",
   "DeletionURL": ""
 }
 ```
+
+### dpaste.com
 
 ```json
 {
