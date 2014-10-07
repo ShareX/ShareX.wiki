@@ -187,3 +187,23 @@ You can copy [JSON](https://en.wikipedia.org/wiki/JSON) code from here and press
   "DeletionURL": ""
 }
 ```
+
+### coinurl.com
+
+```json
+{
+  "Name": "coinurl.com",
+  "RequestType": "GET",
+  "RequestURL": "https://coinurl.com/api.php",
+  "FileFormName": "",
+  "Arguments": {
+    "uuid": "YOUR_UUID_HERE",
+    "url": "$input$"
+  },
+  "ResponseType": "Text",
+  "RegexList": [],
+  "URL": "",
+  "ThumbnailURL": "",
+  "DeletionURL": ""
+}
+```
