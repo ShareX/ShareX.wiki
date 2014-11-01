@@ -9,6 +9,7 @@
 ##Other stuff
 
 * [[Code contribution]]
+* [[Translation]]
 * [ShareX command line arguments](Command line arguments)
 * [FFmpeg options window](FFmpeg options)
 * [[Custom Uploader examples]]
