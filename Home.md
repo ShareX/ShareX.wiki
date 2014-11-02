@@ -8,6 +8,7 @@
 
 ##Other stuff
 
+* [[Changelog]]
 * [[Code contribution]]
 * [[Translation]]
 * [ShareX command line arguments](Command line arguments)
