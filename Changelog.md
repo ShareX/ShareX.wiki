@@ -3,9 +3,11 @@ You can check [commit logs](https://github.com/ShareX/ShareX/commits/master) to 
 
 ---
 
-ShareX 9.4.1 - 2014-11-15
+[ShareX 9.4.1](https://github.com/ShareX/ShareX/releases/tag/v9.4.1) - 2014-11-15
 
 * Added screen recording abort button which will stop and delete recorded video
+
+---
 
 [ShareX 9.4.0](https://github.com/ShareX/ShareX/releases/tag/v9.4.0) - 2014-11-01
 
