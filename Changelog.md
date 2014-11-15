@@ -1,7 +1,11 @@
-Note: Every release have bug fixes and these not included in changelog.  
-You can check [commit logs](https://github.com/ShareX/ShareX/commits/master) for see full history of changes.
+Note: Every release includes bug fixes and these are not included in the changelog.  
+You can check [commit logs](https://github.com/ShareX/ShareX/commits/master) to see full history of changes.
 
 ---
+
+ShareX 9.4.1 - 2014-11-15
+
+* Added screen recording abort button which will stop and delete recorded video
 
 [ShareX 9.4.0](https://github.com/ShareX/ShareX/releases/tag/v9.4.0) - 2014-11-01
 
