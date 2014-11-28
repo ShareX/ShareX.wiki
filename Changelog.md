@@ -3,6 +3,16 @@ You can check [commit logs](https://github.com/ShareX/ShareX/commits/master) to 
 
 ---
 
+[ShareX 9.4.2](https://github.com/ShareX/ShareX/releases/tag/v9.4.2) - 2014-11-28
+
+* Watermark setting will be disabled by default
+* Shape (Rectangle etc.) capture screen dimming can be disabled (by @peppy)
+* Added missing watermark text name parsing button
+* Added -AutoClose CLI command which will close ShareX after all tasks are completed
+* Main window will show currently configured hotkeys when task list is empty (Can be disabled from Application settings -> Advanced)
+
+---
+
 [ShareX 9.4.1](https://github.com/ShareX/ShareX/releases/tag/v9.4.1) - 2014-11-15
 
 * Added custom text support for text uploading
