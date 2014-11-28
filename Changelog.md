@@ -6,7 +6,7 @@ You can check [commit logs](https://github.com/ShareX/ShareX/commits/master) to 
 [ShareX 9.4.2](https://github.com/ShareX/ShareX/releases/tag/v9.4.2) - 2014-11-28
 
 * Watermark setting will be disabled by default
-* Shape (Rectangle etc.) capture screen dimming can be disabled (by @peppy)
+* Shape (Rectangle etc.) capture screen dimming can be disabled (by [@peppy](https://github.com/peppy))
 * Added missing watermark text name parsing button
 * Added -AutoClose CLI command which will close ShareX after all tasks are completed
 * Main window will show currently configured hotkeys when task list is empty (Can be disabled from Application settings -> Advanced)
@@ -48,26 +48,26 @@ You can check [commit logs](https://github.com/ShareX/ShareX/commits/master) to 
 [ShareX 9.3.0](https://github.com/ShareX/ShareX/releases/tag/v9.3.0) - 2014-09-10
 
 * Added custom gradient support to Image effects under "Draw text”
-* PushBullet updated to API v2 and is now listed also as a URL sharing service (by @BallisticLingonberries)
+* PushBullet updated to API v2 and is now listed also as a URL sharing service (by [@BallisticLingonberries](https://github.com/BallisticLingonberries))
 * Hotkey to be able to open screenshots folder
 * Name parser support for %yy for 2 digits year
 * Screen recording video source can be "None" to allow audio-only recording
 * Actions configuration through external programs support customizing Output Extension to make use of programs such as 7z
 * pomf.se file uploader support
 * Added "Upload folder" to upload menu
-* Better single instance support to be able to upload multiple files from Windows Explorer (by @michalx2)
+* Better single instance support to be able to upload multiple files from Windows Explorer (by [@michalx2](https://github.com/michalx2))
 * Added "Cancel task" button to Image editor
 * Added Application settings -> Remember main window position
 * Region capture performance improvements, added circle magnifier
 * Added Application settings -> Advanced -> Tray middle click action setting (allows you to change what will happen when you middle click tray icon)
 * Command line support for all hotkey tasks (Check [wiki](Command line arguments) for more info)
-* MediaFire file uploader support (by @michalx2)
+* MediaFire file uploader support (by [@michalx2](https://github.com/michalx2))
 * Added Task settings -> Advanced -> Auto clear clipboard setting (clears clipboard before upload starts)
 * Imgur album improvements; added direct link setting
 * Added After Capture Task -> Delete file (useful for screen record uploading and deleting file after upload)
 * Added icons to main window right click menu
-* Added "Delete file locally" to main window right click menu (by @WebFreak001)
-* Added "Edit image" to main window right click menu (by @DevAtHome)
+* Added "Delete file locally" to main window right click menu (by [@WebFreak001](https://github.com/WebFreak001))
+* Added "Edit image" to main window right click menu (by [@DevAtHome](https://github.com/DevAtHome))
 * New ShareX logo and icon
 
 ---
@@ -82,7 +82,7 @@ You can check [commit logs](https://github.com/ShareX/ShareX/commits/master) to 
 * Twitter image upload support
 * ownCloud file uploader support
 * nl.cm URL shortener support
-* adf.ly URL shortener support (thanks @LRNAB)
+* adf.ly URL shortener support (by [@LRNAB](https://github.com/LRNAB))
 * bit.ly custom domain support
 * Support to Upload from URL
 * Added Rectangle (Annotate) to capture menu which will allow annotations during rectangle capture
@@ -99,11 +99,11 @@ You can check [commit logs](https://github.com/ShareX/ShareX/commits/master) to 
 * ShareX now uses .NET Framework 4.0, which the installer automatically downloads and installs if needed
 * Switched to OAuth 2.0 for Dropbox, which means you need to re-authenticate
 * Added Export/Import buttons to FTP, Custom uploaders, Image Effects, FFmpeg options which allows exporting settings to clipboard, file or uploading as text, and importing from clipboard or file
-* Added copy.com file uploader support (thanks @KamilKZ)
+* Added copy.com file uploader support (by [@KamilKZ](https://github.com/KamilKZ))
 * Added FFmpeg custom commands support
 * Videos recorded using FFmpeg will no longer play faster when framerate drops
 * Destinations settings window use list tab view now
-* Added gfycat.com file uploader support (thanks @Dinnerbone)
+* Added gfycat.com file uploader support (by [@Dinnerbone](https://github.com/Dinnerbone))
 * Added new Capture menu item and hotkey “Rectangle (Light)” which is lightweight version of Rectangle capture for slower computers
 * Custom domain support for Amazon S3
 * Added help button to FFmpeg which opens up the documentation web page
@@ -151,8 +151,8 @@ You can check [commit logs](https://github.com/ShareX/ShareX/commits/master) to 
 
 * Added drag-and-drop window support
 * Toast notification window click actions
-* Added Pushbullet file uploader support (thanks @BallisticLingonberries)
-* Added Amazon S3 file uploader support (thanks @alanedwardes)
+* Added Pushbullet file uploader support (by [@BallisticLingonberries](https://github.com/BallisticLingonberries))
+* Added Amazon S3 file uploader support (by [@alanedwardes](https://github.com/alanedwardes))
 * Added DNS Changer to Tools menu
 * Added %pn (process name of active window) to name parser
 * Removed Mega file uploader anonymous upload
@@ -181,7 +181,7 @@ You can check [commit logs](https://github.com/ShareX/ShareX/commits/master) to 
 [ShareX 8.5.0](https://github.com/ShareX/ShareX/releases/tag/v8.5.0) - 2014-01-13
  
 * Updated ImageShack uploader to support their latest API
-* Added MediaCrush image uploader support (thanks @SirCmpwn)
+* Added MediaCrush image uploader support (by [@SirCmpwn](https://github.com/SirCmpwn))
 * Added option for toast notifications 
 * Added bit.ly user account support
 * Added UI support to modify personal path
