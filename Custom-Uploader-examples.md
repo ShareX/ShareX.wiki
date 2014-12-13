@@ -207,3 +207,24 @@ You can copy [JSON](https://en.wikipedia.org/wiki/JSON) code from here and press
   "DeletionURL": ""
 }
 ```
+
+### [Stikked](https://github.com/claudehohl/Stikked)
+
+```json
+{
+  "Name": "Stikked",
+  "RequestType": "POST",
+  "RequestURL": "http://paste.scratchbook.ch/api/create",
+  "FileFormName": "",
+  "Arguments": {
+    "text": "$input$",
+    "private": "1",
+    "lang": "text"
+  },
+  "ResponseType": "Text",
+  "RegexList": [],
+  "URL": "",
+  "ThumbnailURL": "",
+  "DeletionURL": ""
+}
+```
