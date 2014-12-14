@@ -2,7 +2,7 @@ These example custom uploader codes can be useful to learn how to use [[Custom U
 
 You can copy [JSON](https://en.wikipedia.org/wiki/JSON) code from here and press "Import -> From clipboard" button in "Custom uploaders" tab to import them.
 
-### imgur.com
+### [Imgur](http://imgur.com)
 
 ```json
 {
@@ -224,6 +224,32 @@ You can copy [JSON](https://en.wikipedia.org/wiki/JSON) code from here and press
   "ResponseType": "Text",
   "RegexList": [],
   "URL": "",
+  "ThumbnailURL": "",
+  "DeletionURL": ""
+}
+```
+
+### [Sticky Notes](http://sayakbanerjee.com/sticky-notes)
+
+```json
+{
+  "Name": "Stick Notes",
+  "RequestType": "POST",
+  "RequestURL": "https://paste.kde.org/api/json/create",
+  "FileFormName": "",
+  "Arguments": {
+    "data": "$input$",
+    "language": "text",
+    "title": "Test",
+    "private": "true",
+    "expire": "31536000"
+  },
+  "ResponseType": "Text",
+  "RegexList": [
+    "\"id\": *\"(.+)\"",
+    "\"hash\": *\"(.+)\""
+  ],
+  "URL": "https://paste.kde.org/$1,1$/$2,1$",
   "ThumbnailURL": "",
   "DeletionURL": ""
 }
