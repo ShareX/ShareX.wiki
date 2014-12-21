@@ -20,11 +20,11 @@ ShareX will open with default settings and won't save any settings (ApplicationC
 
 ### Using hotkey actions
 
-You can use any hotkey actions as command line argument.
+You can use any hotkey action as a command line argument.
 
 Example: `-ClipboardUpload`, `-RectangleRegion`, `-ScreenColorPicker` etc.
 
-You can find full list of hotkey actions from `public enum HotkeyType` in [here](https://github.com/ShareX/ShareX/blob/master/ShareX/Enums.cs).
+You can find the full list of hotkey actions from `public enum HotkeyType` in [here](https://github.com/ShareX/ShareX/blob/master/ShareX/Enums.cs).
 
 ### -workflow "Hotkey description"
 
@@ -32,10 +32,10 @@ You can execute your workflows (hotkey tasks) using their descriptions.
 
 Example: `-workflow "Capture rectangle region & annotate"`
 
-Which will execute your custom hotkey which have that description.
+This will execute your custom hotkey with the matching description.
 
 ### -autoclose
 
-After all tasks completed ShareX will close automatically.
+After all tasks are completed ShareX will close automatically.
 
-Example it can be used to upload two images in same time and then close ShareX after all uploads finished.
+For example it can be used to upload two images at the same time and then close ShareX after all uploads are finished.
