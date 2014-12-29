@@ -3,6 +3,19 @@ You can check [commit logs](https://github.com/ShareX/ShareX/commits/master) to 
 
 ---
 
+[ShareX 9.5.0](https://github.com/ShareX/ShareX/releases/tag/v9.5.0) - 2014-12-29
+
+* Added OneDrive file uploader
+* Application settings and Task settings windows tab navigation changed to a tree navigation
+* Added hotkey based custom uploader selection
+* Actions, custom uploader, image effects list supports item dragging so that you could reorder them
+* Added option to resize image if bigger than a specified size
+* Added -workflow "Hotkey description" CLI command
+* Added hotkey to screen record last region
+* Added hotkey to start auto capture using last region
+
+---
+
 [ShareX 9.4.2](https://github.com/ShareX/ShareX/releases/tag/v9.4.2) - 2014-11-28
 
 * Watermark setting will be disabled by default
