@@ -9,7 +9,7 @@ You can check [commit logs](https://github.com/ShareX/ShareX/commits/master) to 
 * Application settings and Task settings windows tab navigation changed to a tree navigation
 * Added hotkey based custom uploader selection
 * Actions, custom uploader, image effects list supports item dragging so that you could reorder them
-* Added option to resize image if bigger than a specified size
+* Added image effects option to resize image if bigger than a specified size
 * Added -workflow "Hotkey description" CLI command
 * Added hotkey to screen record last region
 * Added hotkey to start auto capture using last region
