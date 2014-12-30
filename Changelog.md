@@ -10,7 +10,7 @@ You can check [commit logs](https://github.com/ShareX/ShareX/commits/master) to 
 * Added hotkey based custom uploader selection
 * Actions, custom uploader, image effects list supports item dragging so that you could reorder them
 * Added image effects option to resize image if bigger than a specified size
-* Added -workflow "Hotkey description" CLI command
+* Added -workflow "Hotkey description" [CLI](Command line arguments) command
 * Added hotkey to screen record last region
 * Added hotkey to start auto capture using last region
 
