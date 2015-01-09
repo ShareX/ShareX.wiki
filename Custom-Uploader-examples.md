@@ -276,3 +276,20 @@ You can copy [JSON](https://en.wikipedia.org/wiki/JSON) code from here and press
   "DeletionURL": ""
 }
 ```
+
+### [upl.io](http://upl.io)
+
+```json
+{
+  "Name": "upl.io",
+  "RequestType": "POST",
+  "RequestURL": "http://upl.io",
+  "FileFormName": "file",
+  "Arguments": {},
+  "ResponseType": "Text",
+  "RegexList": [],
+  "URL": "",
+  "ThumbnailURL": "",
+  "DeletionURL": ""
+}
+```
