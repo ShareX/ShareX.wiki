@@ -2,7 +2,7 @@ These example custom uploader codes can be useful to learn how to use [[Custom U
 
 You can copy [JSON](https://en.wikipedia.org/wiki/JSON) code from here and press "Import -> From clipboard" button in "Custom uploaders" tab to import them.
 
-### [Imgur](http://imgur.com)
+### [imgur.com](http://imgur.com)
 
 ```json
 {
@@ -21,7 +21,7 @@ You can copy [JSON](https://en.wikipedia.org/wiki/JSON) code from here and press
 }
 ```
 
-### bpaste.net
+### [bpaste.net](https://bpaste.net)
 
 ```json
 {
@@ -42,7 +42,7 @@ You can copy [JSON](https://en.wikipedia.org/wiki/JSON) code from here and press
 }
 ```
 
-### tinyurl.com
+### [tinyurl.com](http://tinyurl.com)
 
 ```json
 {
@@ -63,7 +63,7 @@ You can copy [JSON](https://en.wikipedia.org/wiki/JSON) code from here and press
 }
 ```
 
-### [pomf.se](http://pomf.se/)
+### [pomf.se](http://pomf.se)
 
 ```json
 {
@@ -82,7 +82,7 @@ You can copy [JSON](https://en.wikipedia.org/wiki/JSON) code from here and press
 }
 ```
 
-### hizliresim.com
+### [hizliresim.com](http://hizliresim.com)
 
 ```json
 {
@@ -101,7 +101,7 @@ You can copy [JSON](https://en.wikipedia.org/wiki/JSON) code from here and press
 }
 ```
 
-### cubeupload.com Anonymous
+### [cubeupload.com](http://cubeupload.com) Anonymous
 
 ```json
 {
@@ -123,7 +123,7 @@ You can copy [JSON](https://en.wikipedia.org/wiki/JSON) code from here and press
 }
 ```
 
-### cubeupload.com User
+### [cubeupload.com](http://cubeupload.com) User
 
 ```json
 {
@@ -146,7 +146,7 @@ You can copy [JSON](https://en.wikipedia.org/wiki/JSON) code from here and press
 }
 ```
 
-### puush.me
+### [puush.me](http://puush.me)
 
 ```json
 {
@@ -168,7 +168,7 @@ You can copy [JSON](https://en.wikipedia.org/wiki/JSON) code from here and press
 }
 ```
 
-### dpaste.com
+### [dpaste.com](http://dpaste.com)
 
 ```json
 {
@@ -188,7 +188,7 @@ You can copy [JSON](https://en.wikipedia.org/wiki/JSON) code from here and press
 }
 ```
 
-### coinurl.com
+### [coinurl.com](https://coinurl.com)
 
 ```json
 {
@@ -229,7 +229,7 @@ You can copy [JSON](https://en.wikipedia.org/wiki/JSON) code from here and press
 }
 ```
 
-### [Sticky Notes](http://sayakbanerjee.com/sticky-notes)
+### [Sticky Notes](http://sayakb.github.io/sticky-notes/pages/home)
 
 ```json
 {
@@ -250,6 +250,28 @@ You can copy [JSON](https://en.wikipedia.org/wiki/JSON) code from here and press
     "\"hash\": *\"(.+)\""
   ],
   "URL": "https://paste.kde.org/$1,1$/$2,1$",
+  "ThumbnailURL": "",
+  "DeletionURL": ""
+}
+```
+
+### [uploadpie.com](http://uploadpie.com)
+
+```json
+{
+  "Name": "uploadpie.com",
+  "RequestType": "POST",
+  "RequestURL": "http://uploadpie.com",
+  "FileFormName": "uploadedfile",
+  "Arguments": {
+    "upload": "1",
+    "expire": "4"
+  },
+  "ResponseType": "Text",
+  "RegexList": [
+    "value=\"(.+?)\""
+  ],
+  "URL": "$1,1$",
   "ThumbnailURL": "",
   "DeletionURL": ""
 }
