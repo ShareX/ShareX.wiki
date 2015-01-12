@@ -5,6 +5,11 @@
 * How to use GitHub so you can pull/push translations;
 * Good patience - because translation can take long time and can be boring. So it is better for you to not waste your time if you are going to give up in middle of translation.
 
+## Current translations
+* Türkçe (Turkish)
+* Deutsch (German)
+* Français (French)
+
 ## How to start translating?
 
 Best way would be to contact us using [web site](http://getsharex.com) contact form and after that using Hangouts (Google Talk) to contact further because probably you are going to have a lot of questions to ask when translating.
