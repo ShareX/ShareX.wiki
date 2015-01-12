@@ -293,3 +293,22 @@ You can copy [JSON](https://en.wikipedia.org/wiki/JSON) code from here and press
   "DeletionURL": ""
 }
 ```
+
+### [lookpic.com](http://lookpic.com)
+
+```json
+{
+  "Name": "lookpic.com",
+  "RequestType": "POST",
+  "RequestURL": "http://lookpic.com/upload.php",
+  "FileFormName": "image",
+  "Arguments": {},
+  "ResponseType": "Text",
+  "RegexList": [
+    "value='<a href=\"(.+?)\".+<img src=\"(.+?)\""
+  ],
+  "URL": "$1,1$",
+  "ThumbnailURL": "$1,2$",
+  "DeletionURL": ""
+}
+```
