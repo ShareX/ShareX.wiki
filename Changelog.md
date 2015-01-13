@@ -3,11 +3,11 @@ You can check [commit logs](https://github.com/ShareX/ShareX/commits/master) to 
 
 [ShareX 9.6.0](https://github.com/ShareX/ShareX/releases/tag/v9.6.0) - 2015-01-15
 
-* Added hubiC file uploader (by @Kouga)
+* Added hubiC file uploader (by [@Kouga](https://github.com/Kouga))
 * Ability to customize browser which URLs is opened
-* Added Simplified Chinese translation (by @jiajiechan) [Help us translate ShareX to your language](Translation)
-* Added French translation (by @nwies)
-* Added German translation (by @Starbug2)
+* Added Simplified Chinese translation (by [@jiajiechan](https://github.com/jiajiechan)) [Help us translate ShareX to your language](Translation)
+* Added French translation (by [@nwies](https://github.com/nwies))
+* Added German translation (by [@Starbug2](https://github.com/Starbug2))
 
 ---
 
