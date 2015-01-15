@@ -6,9 +6,11 @@
 * Good patience - because translation can take long time and can be boring. So it is better for you to not waste your time if you are going to give up in middle of translation.
 
 ## Current translations
+
 * Türkçe (Turkish)
 * Deutsch (German)
 * Français (French)
+* 简体中文 (Simplified Chinese)
 
 ## How to start translating?
 
