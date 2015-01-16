@@ -4,7 +4,7 @@
 * Good understanding of ShareX settings so that during translation you know exactly what you are translating;
 * How to use GitHub so you can pull/push translations;
 * Good patience - because translation can take long time and can be boring. So it is better for you to not waste your time if you are going to give up in middle of translation; 
-* Willing to communicate with the developers frequently using Hangouts or Steam until all issues with the translation are ironed out.
+* Willing to communicate with the developers frequently using Hangouts (formerly Google Talk) or Steam until all issues with the translation are ironed out.
 
 ## Current translations
 
