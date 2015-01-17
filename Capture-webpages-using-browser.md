@@ -8,7 +8,7 @@
 
 * Copy Image
 
-* * Do "Clipboard upload" in ShareX.
+* Do "Clipboard upload" in ShareX.
 
 ## How to capture webpage using Firefox?
 
