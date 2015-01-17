@@ -6,6 +6,10 @@
 
 ![](http://i.imgur.com/dMq8CGF.png)
 
+* Press Copy image
+
+![](http://i.imgur.com/vSedaxK.png)
+
 ## If you are using Firefox
 
 * In Firefox press `Shift + F2` which will open Firefox developer toolbar.
@@ -17,6 +21,8 @@
 ## Clipboard upload
 
 * Do "Clipboard upload" in ShareX.
+
+http://i.imgur.com/vSedaxK.png
 
 Setting hotkey for "Clipboard upload" is recommended:
 
