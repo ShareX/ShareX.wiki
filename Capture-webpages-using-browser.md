@@ -6,7 +6,7 @@
 
 ![](http://i.imgur.com/dMq8CGF.png)
 
-* Press Copy image
+* Copy image
 
 ![](http://i.imgur.com/vSedaxK.png)
 
