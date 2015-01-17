@@ -8,10 +8,12 @@
 
 ## Current translations
 
+* English
 * Türkçe (Turkish)
 * Deutsch (German)
 * Français (French)
 * 简体中文 (Simplified Chinese)
+* Magyar (Hungarian)
 
 ## How to start translating?
 
