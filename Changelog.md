@@ -8,6 +8,7 @@ You can check [commit logs](https://github.com/ShareX/ShareX/commits/master) to 
 * Added Simplified Chinese translation (by [@jiajiechan](https://github.com/jiajiechan))
 * Added French translation (by [@nwies](https://github.com/nwies))
 * Added German translation (by [@Starbug2](https://github.com/Starbug2))
+* Added Hungarian translation (by [@devBluestar](https://github.com/devBluestar))
 * ShareX will now check for updates every hour
 
 ---
