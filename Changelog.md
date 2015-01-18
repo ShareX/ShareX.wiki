@@ -485,37 +485,37 @@ ZUploader 3.8 - 2011-01-02
 
 ZUploader 3.6 - 2010-12-15
 
-* 3.6 - Added buffer size setting to improve upload speed {Jaex}
-* 3.5 - Added support to copy multiple URLs in history form {Jaex}
-* 3.4 - Text file detection improved for detecting popular programming code files {Jaex}
-* 3.3 - Image and text encoding operations moved to upload thread to prevent the main window from freezing {Jaex}
-* 3.2 - Drag & drop bitmap / text support {Jaex}
-* 3.1 - Startup time improved by using precompiled xml serialization dll (SGEN) and threads {Jaex}
-* 3.0 - Improved uploading speed and memory allocation especially for big uploads, many bug fixes {Jaex}
-* 2.8 - Added auto naming settings for clipboard upload {Jaex}
-* 2.7 - Added new file uploader: filez.muffinz.eu {semas123}
-* 2.6 - Added debug tab to settings form which also saves debug messages automatically to "ZUploaderPersonalPath/Log_(Month)_(Year).txt" {Jaex}
-* 2.5 - Added "Show response" button to right click menu to see upload response (Useful for debugging) {Jaex}
-* 2.4 - Added new CLI command (-clipboardupload) {Jaex}
-* 2.3 - Portable support {Jaex}
-* 2.2 - Added image viewer to history form {Jaex}
-* 2.1 - Added filters to history form {Jaex}
-* 2.0 - History support using SQLite as database {Jaex}
-* 1.5 - Image settings for changing image related settings such as image format, quality etc. {Jaex}
-* 1.4 - Single instance support for better shell extension uploading (Useful for CLI uploads) {Jaex}
-* 1.3 - Added "Stop upload" button to right click menu {Jaex}
+* 3.6 - Added buffer size setting to improve upload speed
+* 3.5 - Added support to copy multiple URLs in history form
+* 3.4 - Text file detection improved for detecting popular programming code files
+* 3.3 - Image and text encoding operations moved to upload thread to prevent the main window from freezing
+* 3.2 - Drag & drop bitmap / text support
+* 3.1 - Startup time improved by using precompiled xml serialization dll (SGEN) and threads
+* 3.0 - Improved uploading speed and memory allocation especially for big uploads, many bug fixes
+* 2.8 - Added auto naming settings for clipboard upload
+* 2.7 - Added new file uploader: filez.muffinz.eu
+* 2.6 - Added debug tab to settings form which also saves debug messages automatically to "ZUploaderPersonalPath/Log_(Month)_(Year).txt"
+* 2.5 - Added "Show response" button to right click menu to see upload response (Useful for debugging)
+* 2.4 - Added new CLI command (-clipboardupload)
+* 2.3 - Portable support
+* 2.2 - Added image viewer to history form
+* 2.1 - Added filters to history form
+* 2.0 - History support using SQLite as database
+* 1.5 - Image settings for changing image related settings such as image format, quality etc.
+* 1.4 - Single instance support for better shell extension uploading (Useful for CLI uploads)
+* 1.3 - Added "Stop upload" button to right click menu
 
 ---
 
 ZUploader 1.2 - 2010-05-13
 
-* 1.2 - Added support for Shell Extension "Upload using ZUploader" {Jaex}
+* 1.2 - Added support for Shell Extension "Upload using ZUploader"
 
 ---
 
 ZUploader 1.1 - 2010-04-06
 
-* 1.1 - Reconfigured UI {Jaex}, Added proxy support {McoreD}
+* 1.1 - Reconfigured UI, Added proxy support
 
 ---
 
