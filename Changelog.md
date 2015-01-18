@@ -1,6 +1,8 @@
 Note: Every release includes bug fixes. These are not included in the changelog.  
 You can check [commit logs](https://github.com/ShareX/ShareX/commits/master) to see full history of changes.
 
+---
+
 [ShareX 9.6.0](https://github.com/ShareX/ShareX/releases/tag/v9.6.0) - 2015-01-19
 
 * Ability to customize browser which URLs is opened
