@@ -1,9 +1,8 @@
 Note: Every release includes bug fixes. These are not included in the changelog.  
 You can check [commit logs](https://github.com/ShareX/ShareX/commits/master) to see full history of changes.
 
-[ShareX 9.6.0](https://github.com/ShareX/ShareX/releases/tag/v9.6.0) - 2015-01-15
+[ShareX 9.6.0](https://github.com/ShareX/ShareX/releases/tag/v9.6.0) - 2015-01-19
 
-* Added hubiC file uploader (by [@Kouga-](https://github.com/Kouga-))
 * Ability to customize browser which URLs is opened
 * Added Simplified Chinese translation (by [@jiajiechan](https://github.com/jiajiechan))
 * Added French translation (by [@nwies](https://github.com/nwies))
