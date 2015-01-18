@@ -242,7 +242,7 @@ This update is focused on performance improvements and features additions to ima
 
 ---
 
-[ShareX 8.3 r747](https://github.com/ShareX/ShareX/releases/tag/v8.3.0) - 2013-11-02
+[ShareX 8.3.0.747](https://github.com/ShareX/ShareX/releases/tag/v8.3.0) - 2013-11-02
 
 * Tray icon can now report progress percentage
 * Color picker improvements
@@ -252,7 +252,7 @@ This update is focused on performance improvements and features additions to ima
 
 ---
 
-ShareX 8.2 r655 – 2013-09-26
+ShareX 8.2.0.655 – 2013-09-26
 
 * Added folder indexer with support for text, HTML and XML
 * Option to change clipboard content format for wider software compatibility 
@@ -263,7 +263,7 @@ ShareX 8.2 r655 – 2013-09-26
 
 ---
 
-ShareX 8.1 r573 - 2013-09-04
+ShareX 8.1.0.573 - 2013-09-04
 
 * Redesigned main configuration with simplified settings
 * Improved hotkey system to support all possible hotkey specific tasks 
@@ -273,7 +273,7 @@ ShareX 8.1 r573 - 2013-09-04
 
 ---
 
-ShareX 8.0 r463 - 2013-08-12
+ShareX 8.0.0.463 - 2013-08-12
 
 * Ability to create custom hotkeys with task settings
 * Unlimited screen recorder support
@@ -420,7 +420,108 @@ ShareX 6.0.0.161 - 2012-06-09
 
 ---
 
-[ZUploader 1.0 (2010-03-28) to 5.5 (2012-03-07)](http://zscreen.googlecode.com/svn/trunk/ZUploader/Docs/VersionHistory.txt)
+ZUploader 5.5.0 - 2012-03-07
+
+* 5.5.0 Added Email as file uploader
+* 5.4.1 Clipboard upload auto detects URL and shortens it
+* 5.4.0 Added optional shadow capture for transparent capture
+* 5.3.1 Settings are backed up for automatic recovery
+* 5.3.0 Added Twitpic, Twitsnaps and yFrog
+* 5.2.1 Improved tray menu
+* 5.2.0 New updater with automatic downloader
+* 5.1.0 Added image resize settings
+
+---
+
+ZUploader 5.0.0 - 2012-01-10
+
+* 5.0.0 Added Window & Control capture support to shape captures
+* 4.9.0 Added new post-capture option: save screenshots to file
+* 4.8.0 Added Box file uploader support
+
+---
+
+ZUploader 4.7.2 - 2011-10-31
+
+* 4.7.2 Supported image/text/file based FTP destinations
+* 4.7.1 Added camera sound when capture is made
+* 4.7.0 Added Transparent window capture
+
+---
+
+ZUploader 4.6.0 - 2011-10-07
+
+* 4.6.0 Added Hotkeys support
+* 4.5.0 Added support to capture window from a list of windows
+
+---
+
+ZUploader 4.4.0 - 2011-09-27
+
+* 4.4.0 Added support to capture shapes to Clipboard
+* 4.3.0 Added Minus uploader support
+* 4.2.0 Added Photobucket uploader support
+* 4.1.1 Added user account support for Goo.gl URL Shortener service
+* 4.1.0 Added tray icon support
+* 4.0.0 Added Capture menu to capture rectangle, rounded rectangle, ellipse, triangle, diamond, polygon and freehand shapes
+
+---
+
+ZUploader 3.12 - 2011-05-28
+
+* 3.12 Plugin system to perform Crop Shot and Entire Screen capture
+* 3.11 New Uploaders Configuration window to setup user accounts
+* 3.10 Added Clipboard Content Viewer to confirm uploading using Clipboard
+* 3.09 Added URL Shortener support
+
+---
+
+ZUploader 3.8 - 2011-01-02
+
+* 3.8 - Added ClipboardUpload hotkey (Ctrl + Page up)
+* 3.7 - Added upload queue system to limit simultaneous uploads
+
+---
+
+ZUploader 3.6 - 2010-12-15
+
+* 3.6 - Added buffer size setting to improve upload speed {Jaex}
+* 3.5 - Added support to copy multiple URLs in history form {Jaex}
+* 3.4 - Text file detection improved for detecting popular programming code files {Jaex}
+* 3.3 - Image and text encoding operations moved to upload thread to prevent the main window from freezing {Jaex}
+* 3.2 - Drag & drop bitmap / text support {Jaex}
+* 3.1 - Startup time improved by using precompiled xml serialization dll (SGEN) and threads {Jaex}
+* 3.0 - Improved uploading speed and memory allocation especially for big uploads, many bug fixes {Jaex}
+* 2.8 - Added auto naming settings for clipboard upload {Jaex}
+* 2.7 - Added new file uploader: filez.muffinz.eu {semas123}
+* 2.6 - Added debug tab to settings form which also saves debug messages automatically to "ZUploaderPersonalPath/Log_(Month)_(Year).txt" {Jaex}
+* 2.5 - Added "Show response" button to right click menu to see upload response (Useful for debugging) {Jaex}
+* 2.4 - Added new CLI command (-clipboardupload) {Jaex}
+* 2.3 - Portable support {Jaex}
+* 2.2 - Added image viewer to history form {Jaex}
+* 2.1 - Added filters to history form {Jaex}
+* 2.0 - History support using SQLite as database {Jaex}
+* 1.5 - Image settings for changing image related settings such as image format, quality etc. {Jaex}
+* 1.4 - Single instance support for better shell extension uploading (Useful for CLI uploads) {Jaex}
+* 1.3 - Added "Stop upload" button to right click menu {Jaex}
+
+---
+
+ZUploader 1.2 - 2010-05-13
+
+* 1.2 - Added support for Shell Extension "Upload using ZUploader" {Jaex}
+
+---
+
+ZUploader 1.1 - 2010-04-06
+
+* 1.1 - Reconfigured UI {Jaex}, Added proxy support {McoreD}
+
+---
+
+ZUploader 1.0 - 2010-03-28
+
+* 1.0 - Initial version
 
 ---
 
