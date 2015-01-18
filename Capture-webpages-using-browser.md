@@ -22,8 +22,6 @@
 
 * Do "Clipboard upload" in ShareX.
 
-http://i.imgur.com/vSedaxK.png
-
 Setting hotkey for "Clipboard upload" is recommended:
 
 ![](http://i.imgur.com/kIg5Ww1.png)
