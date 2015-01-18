@@ -5,11 +5,11 @@ You can check [commit logs](https://github.com/ShareX/ShareX/commits/master) to 
 
 [ShareX 9.6.0](https://github.com/ShareX/ShareX/releases/tag/v9.6.0) - 2015-01-19
 
-* Ability to customize browser which URLs is opened
-* Added Simplified Chinese translation (by [@jiajiechan](https://github.com/jiajiechan))
-* Added French translation (by [@nwies](https://github.com/nwies))
 * Added German translation (by [@Starbug2](https://github.com/Starbug2))
+* Added French translation (by [@nwies](https://github.com/nwies))
+* Added Simplified Chinese translation (by [@jiajiechan](https://github.com/jiajiechan))
 * Added Hungarian translation (by [@devBluestar](https://github.com/devBluestar))
+* Ability to customize browser which URLs is opened
 * ShareX will now check for updates every hour
 
 ---
