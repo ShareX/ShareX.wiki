@@ -3,6 +3,12 @@ You can check [commit logs](https://github.com/ShareX/ShareX/commits/master) to 
 
 ---
 
+[ShareX 9.6.1](https://github.com/ShareX/ShareX/releases/tag/v9.6.1) - 2015-01-21
+
+* Bug fixes
+
+---
+
 [ShareX 9.6.0](https://github.com/ShareX/ShareX/releases/tag/v9.6.0) - 2015-01-19
 
 * Added German translation (by [@Starbug2](https://github.com/Starbug2))
