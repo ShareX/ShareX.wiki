@@ -312,3 +312,22 @@ You can copy [JSON](https://en.wikipedia.org/wiki/JSON) code from here and press
   "DeletionURL": ""
 }
 ```
+
+### [uguu.se](http://uguu.se)
+
+```json
+{
+  "Name": "uguu.se",
+  "RequestType": "POST",
+  "RequestURL": "http://uguu.se/api.php?d=upload",
+  "FileFormName": "file",
+  "Arguments": {
+    "name": ""
+  },
+  "ResponseType": "Text",
+  "RegexList": [],
+  "URL": "",
+  "ThumbnailURL": "",
+  "DeletionURL": ""
+}
+```
