@@ -2,7 +2,7 @@
 
 * [How to upload images to Dropbox?](Dropbox)
 * [How to record screen with FFmpeg?](FFmpeg)
-* [How to capture webpage using Firefox?](Capture webpage using Firefox)
+* [How to capture webpage using browser?](Capture webpages using browser)
 * [How to use Custom Uploader?](Custom Uploader)
 * [Region screen capture tips and hotkeys](Region screen capture)
 
