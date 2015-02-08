@@ -3,6 +3,15 @@ You can check [commit logs](https://github.com/ShareX/ShareX/commits/master) to 
 
 ---
 
+[ShareX 9.6.2](https://github.com/ShareX/ShareX/releases/tag/v9.6.2) - 2015-02-15
+
+* Added Lambda File uploader (by @marcusant)
+* Added recent links menu to tray menu
+* Added support for 60 fps FFmpeg screen recording
+* Added Screen Color Picker to Tools menu
+
+---
+
 [ShareX 9.6.1](https://github.com/ShareX/ShareX/releases/tag/v9.6.1) - 2015-01-21
 
 * Bug fixes
