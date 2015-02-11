@@ -3,12 +3,14 @@ You can check [commit logs](https://github.com/ShareX/ShareX/commits/master) to 
 
 ---
 
-[ShareX 9.6.2](https://github.com/ShareX/ShareX/releases/tag/v9.6.2) - 2015-02-15
+[ShareX 9.7.0](https://github.com/ShareX/ShareX/releases/tag/v9.7.0) - 2015-02-11
 
-* Added Lambda File uploader (by @marcusant)
+* Added [Lambda](http://lambda.sx) file uploader (by @marcusant)
 * Added recent links menu to tray menu
-* Added support for 60 fps FFmpeg screen recording
-* Added Screen Color Picker to Tools menu
+* Increased FFmpeg FPS limit to 60 and GIF FPS limit to 30
+* "Screen color picker" in Tools menu is now called "Color picker"
+* Added new "Screen color picker" tool which allows to get color from screen quickly
+* Added "Screen recording (FFmpeg)" and "Screen recording (GIF)" hotkeys and removed screen recording output option to make it easy to set hotkey
 
 ---
 
