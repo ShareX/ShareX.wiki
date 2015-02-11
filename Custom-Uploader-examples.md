@@ -323,6 +323,7 @@ You can copy [JSON](https://en.wikipedia.org/wiki/JSON) code from here and press
   "FileFormName": "file",
   "Arguments": {
     "name": ""
+    "randomname": ""
   },
   "ResponseType": "Text",
   "RegexList": [],
