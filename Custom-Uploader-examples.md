@@ -322,7 +322,7 @@ You can copy [JSON](https://en.wikipedia.org/wiki/JSON) code from here and press
   "RequestURL": "http://uguu.se/api.php?d=upload",
   "FileFormName": "file",
   "Arguments": {
-    "name": ""
+    "name": "",
     "randomname": ""
   },
   "ResponseType": "Text",
