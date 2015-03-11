@@ -6,9 +6,8 @@ You can check [commit logs](https://github.com/ShareX/ShareX/commits/master) to 
 [ShareX 9.8.0](https://github.com/ShareX/ShareX/releases/tag/v9.8.0) - 2015-03-11
 
 * Added imgrush.com image uploader
-* Added file extension based uploader support
+* Ability to choose image/text uploader via add/remove image/text extensions support
 * Added Hex color info to screen color picker
-* Added MediaCrush Custom API URL support
 * Removed RapidShare file uploader 
 * Removed MediaCrush image uploader
 * Added v.gd URL shortener
