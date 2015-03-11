@@ -3,6 +3,19 @@ You can check [commit logs](https://github.com/ShareX/ShareX/commits/master) to 
 
 ---
 
+[ShareX 9.8.0](https://github.com/ShareX/ShareX/releases/tag/v9.8.0) - 2015-03-11
+
+* Added imgrush.com image uploader
+* Added file extension based uploader support
+* Added Hex color info to screen color picker
+* Added MediaCrush Custom API URL support
+* Removed RapidShare file uploader 
+* Removed MediaCrush image uploader
+* Added v.gd URL shortener
+* Added Automate to Tools menu for script based automation
+
+---
+
 [ShareX 9.7.0](https://github.com/ShareX/ShareX/releases/tag/v9.7.0) - 2015-02-11
 
 * Added [Lambda](http://lambda.sx) file uploader (by @marcusant)
