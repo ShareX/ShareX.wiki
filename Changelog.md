@@ -1,6 +1,15 @@
 Note: Every release includes bug fixes. These are not included in the changelog.  
 You can check [commit logs](https://github.com/ShareX/ShareX/commits/master) to see full history of changes.
 
+[ShareX 9.9.0](https://github.com/ShareX/ShareX/releases/tag/v9.9.0) - 2015-04-12
+
+* Added transparent rectangle capture (without freezing screen)
+* Added Korean translation (by @123jimin)
+* Added Spanish translation (by @ovnisoftware)
+* Image effects window can load image from clipboard
+* Added vgy.me image uploader
+* Added custom time zone option for name pattern
+
 ---
 
 [ShareX 9.8.0](https://github.com/ShareX/ShareX/releases/tag/v9.8.0) - 2015-03-11
