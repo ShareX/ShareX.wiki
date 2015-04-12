@@ -1,11 +1,13 @@
 Note: Every release includes bug fixes. These are not included in the changelog.  
 You can check [commit logs](https://github.com/ShareX/ShareX/commits/master) to see full history of changes.
 
+---
+
 [ShareX 9.9.0](https://github.com/ShareX/ShareX/releases/tag/v9.9.0) - 2015-04-12
 
 * Added transparent rectangle capture (without freezing screen)
-* Added Korean translation (by @123jimin)
-* Added Spanish translation (by @ovnisoftware)
+* Added Korean translation (by [@123jimin](https://github.com/123jimin))
+* Added Spanish translation (by [@ovnisoftware](https://github.com/ovnisoftware))
 * Image effects window can load image from clipboard
 * Added vgy.me image uploader
 * Added custom time zone option for name pattern
@@ -26,7 +28,7 @@ You can check [commit logs](https://github.com/ShareX/ShareX/commits/master) to 
 
 [ShareX 9.7.0](https://github.com/ShareX/ShareX/releases/tag/v9.7.0) - 2015-02-11
 
-* Added [Lambda](http://lambda.sx) file uploader (by @marcusant)
+* Added [Lambda](http://lambda.sx) file uploader (by [@marcusant](https://github.com/marcusant))
 * Added recent links menu to tray menu
 * Increased FFmpeg FPS limit to 60 and GIF FPS limit to 30
 * "Screen color picker" in Tools menu is now called "Color picker"
