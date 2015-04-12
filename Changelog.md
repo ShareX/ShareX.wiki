@@ -9,19 +9,19 @@ You can check [commit logs](https://github.com/ShareX/ShareX/commits/master) to 
 * Added Korean translation (by [@123jimin](https://github.com/123jimin))
 * Added Spanish translation (by [@ovnisoftware](https://github.com/ovnisoftware))
 * Image effects window can load image from clipboard
-* Added vgy.me image uploader
+* Added [vgy.me](http://vgy.me) image uploader
 * Added custom time zone option for name pattern
 
 ---
 
 [ShareX 9.8.0](https://github.com/ShareX/ShareX/releases/tag/v9.8.0) - 2015-03-11
 
-* Added imgrush.com image uploader
+* Added [imgrush.com](https://imgrush.com) image uploader
 * Ability to choose image/text uploader via add/remove image/text extensions support
 * Added Hex color info to screen color picker
 * Removed RapidShare file uploader 
 * Removed MediaCrush image uploader
-* Added v.gd URL shortener
+* Added [v.gd](http://v.gd) URL shortener
 * Added Automate to Tools menu for script based automation
 
 ---
