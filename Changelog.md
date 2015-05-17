@@ -5,12 +5,12 @@ You can check [commit logs](https://github.com/ShareX/ShareX/commits/master) to 
 
 [ShareX 9.10](https://github.com/ShareX/ShareX/releases/tag/v9.10.0) - 2015-05-17
 
-* Added tips to region capture (F1 key will hide/show it)
+* Added tips to region capture (```F1``` key will hide/show it)
 * Region capture startup time improvement
 * Region capture rectangle info will be shown at the top of the region instead of inside
 * Added coordinate info in region capture under magnifier (pressing Ctrl+C will copy coordinate to clipboard)
 * Numeric keys will capture the corresponding monitor while in region capture e.g. 1 will capture first monitor
-* ~ key will capture monitor where cursor is in region capture
+* ```~``` key will capture monitor where cursor is in region capture
 * WebM changes to improve frame rate and quality
 * Dutch support (by [@wforums](https://github.com/wforums))
 * Amazon S3 authentication v4 support (by [@alanedwardes](https://github.com/alanedwardes))
@@ -19,7 +19,7 @@ You can check [commit logs](https://github.com/ShareX/ShareX/commits/master) to 
 * Improved Twitter UI in destination settings
 * Added skip message box and default message settings for Twitter
 * Error message boxes for FTP client and Tweet message if valid account is not found
-* In main window list Ctrl+C and Ctrl+X will check for shortened url, normal url, and file path to copy in that order. Ctrl+Shift+C will copy file path.
+* In main window list ```Ctrl + C``` and ```Ctrl + X``` will check for shortened url, normal url, and file path to copy in that order. ```Ctrl + Shift + C``` will copy file path.
 
 ---
 
