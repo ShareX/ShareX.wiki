@@ -8,7 +8,7 @@ You can check [commit logs](https://github.com/ShareX/ShareX/commits/master) to 
 * Added tips to region capture (```F1``` key will hide/show it)
 * Region capture startup time improvement
 * Region capture rectangle info will be shown at the top of the region instead of inside
-* Added coordinate info in region capture under magnifier (pressing Ctrl+C will copy coordinate to clipboard)
+* Added coordinate info in region capture under magnifier (pressing ```Ctrl + C``` will copy coordinate to clipboard)
 * Numeric keys will capture the corresponding monitor while in region capture e.g. 1 will capture first monitor
 * ```~``` key will capture monitor where cursor is in region capture
 * WebM changes to improve frame rate and quality
