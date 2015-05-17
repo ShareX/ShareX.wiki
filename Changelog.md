@@ -10,7 +10,7 @@ You can check [commit logs](https://github.com/ShareX/ShareX/commits/master) to 
 * Region capture rectangle info will be shown at the top of the region instead of inside
 * Added coordinate info in region capture under magnifier (pressing ```Ctrl + C``` will copy coordinate to clipboard)
 * Numeric keys will capture the corresponding monitor while in region capture e.g. 1 will capture first monitor
-* ```~``` key will capture monitor where cursor is in region capture
+* In region capture ```~``` key will capture monitor where cursor is
 * WebM changes to improve frame rate and quality
 * Dutch support (by [@wforums](https://github.com/wforums))
 * Amazon S3 authentication v4 support (by [@alanedwardes](https://github.com/alanedwardes))
