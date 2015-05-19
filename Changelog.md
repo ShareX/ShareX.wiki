@@ -585,4 +585,4 @@ ZUploader 1.0 - 2010-03-28
 
 ---
 
-[ZScreen 1.0 (2007-08-22) to 4.9 (2012-03-08)](http://zscreen.googlecode.com/svn/trunk/ZScreenLib/Documents/VersionHistory.txt)
+[ZScreen 1.0 (2007-08-22) to 4.9 (2012-03-08)](https://raw.githubusercontent.com/ShareX/ZScreen_Google_Code/master/ZScreenLib/Documents/VersionHistory.txt)
