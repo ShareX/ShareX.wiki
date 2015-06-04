@@ -1,5 +1,6 @@
 ## What you need to know
 
+* **Please refrain from using machine translation e.g. Google Translator**
 * Fluency in English;
 * Good understanding of ShareX settings so that during translation you know exactly what you are translating;
 * How to use GitHub so you can pull/push translations;
