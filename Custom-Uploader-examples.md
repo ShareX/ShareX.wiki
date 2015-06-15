@@ -332,3 +332,41 @@ You can copy [JSON](https://en.wikipedia.org/wiki/JSON) code from here and press
   "DeletionURL": ""
 }
 ```
+
+### [maxfile.ro](https://maxfile.ro)
+
+```json
+{
+  "Name": "maxfile.ro",
+  "RequestType": "POST",
+  "RequestURL": "https://maxfile.ro/static/upload.php",
+  "FileFormName": "files[]",
+  "Arguments": {},
+  "ResponseType": "Text",
+  "RegexList": [
+    "\"url\":\"(.+?)\""
+  ],
+  "URL": "https://d.maxfile.ro/$1,1$",
+  "ThumbnailURL": "",
+  "DeletionURL": ""
+}
+```
+
+### [loveisover.me](http://img.loveisover.me)
+
+```json
+{
+  "Name": "loveisover.me",
+  "RequestType": "POST",
+  "RequestURL": "http://img.loveisover.me/upload.php",
+  "FileFormName": "files[]",
+  "Arguments": {},
+  "ResponseType": "Text",
+  "RegexList": [
+    "\"url\":\"(.+?)\""
+  ],
+  "URL": "http://a.loveisover.me/$1,1$",
+  "ThumbnailURL": "",
+  "DeletionURL": ""
+}
+```
