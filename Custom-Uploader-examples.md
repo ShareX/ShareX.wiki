@@ -370,3 +370,22 @@ You can copy [JSON](https://en.wikipedia.org/wiki/JSON) code from here and press
   "DeletionURL": ""
 }
 ```
+
+### [anoxy.se](http://anoxy.se)
+
+```json
+{
+  "Name": "anoxy.se",
+  "RequestType": "POST",
+  "RequestURL": "http://anoxy.se/ajax/upload/process_uploads.php",
+  "FileFormName": "file[0]",
+  "Arguments": {},
+  "ResponseType": "Text",
+  "RegexList": [
+    "\"id\":(\\d+)?,"
+  ],
+  "URL": "http://anoxy.se/download.php?id=$1,1$",
+  "ThumbnailURL": "",
+  "DeletionURL": ""
+}
+```
