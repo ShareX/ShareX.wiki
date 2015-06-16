@@ -101,7 +101,7 @@ These example custom uploader codes can be useful to learn how to use [[Custom U
 }
 ```
 
-### [cubeupload.com](http://cubeupload.com) Anonymous
+### [cubeupload.com](http://cubeupload.com) (Anonymous)
 
 ```json
 {
@@ -123,7 +123,7 @@ These example custom uploader codes can be useful to learn how to use [[Custom U
 }
 ```
 
-### [cubeupload.com](http://cubeupload.com) User
+### [cubeupload.com](http://cubeupload.com) (User)
 
 ```json
 {
@@ -385,6 +385,27 @@ These example custom uploader codes can be useful to learn how to use [[Custom U
     "\"id\":(\\d+)?,"
   ],
   "URL": "http://anoxy.se/download.php?id=$1,1$",
+  "ThumbnailURL": "",
+  "DeletionURL": ""
+}
+```
+
+### [waa.ai](https://waa.ai)
+
+```json
+{
+  "Name": "waa.ai",
+  "RequestType": "POST",
+  "RequestURL": "https://api.waa.ai/shorten",
+  "FileFormName": "",
+  "Arguments": {
+    "url": "$input$"
+  },
+  "ResponseType": "Text",
+  "RegexList": [
+    "\"short_code\":\"(.+?)\""
+  ],
+  "URL": "https://waa.ai/$1,1$",
   "ThumbnailURL": "",
   "DeletionURL": ""
 }
