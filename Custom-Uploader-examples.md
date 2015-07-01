@@ -352,25 +352,6 @@ These example custom uploader codes can be useful to learn how to use [[Custom U
 }
 ```
 
-### [loveisover.me](http://img.loveisover.me)
-
-```json
-{
-  "Name": "loveisover.me",
-  "RequestType": "POST",
-  "RequestURL": "http://img.loveisover.me/upload.php",
-  "FileFormName": "files[]",
-  "Arguments": {},
-  "ResponseType": "Text",
-  "RegexList": [
-    "\"url\":\"(.+?)\""
-  ],
-  "URL": "http://a.loveisover.me/$1,1$",
-  "ThumbnailURL": "",
-  "DeletionURL": ""
-}
-```
-
 ### [anoxy.se](http://anoxy.se)
 
 ```json
