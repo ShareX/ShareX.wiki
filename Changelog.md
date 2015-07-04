@@ -1,5 +1,28 @@
-Note: Every release includes bug fixes. These are not included in the changelog.  
-You can check [commit logs](https://github.com/ShareX/ShareX/commits/master) to see full history of changes.
+Note: Every release includes bug fixes. These are not included in the changelog.
+
+---
+
+[ShareX 10.0.0](https://github.com/ShareX/ShareX/releases/tag/v10.0.0) - 2015-07-04
+
+* Added [FFmpeg](https://www.ffmpeg.org) GIF encoding support
+* Added GIF encoder setting in "Screen recorder" tab and it defaults to FFmpeg
+* Added [FFmpeg](https://www.ffmpeg.org) [x265](https://trac.ffmpeg.org/wiki/Encode/H.265) encoding support (browsers do not support it yet)
+* Added webpage capture
+* Added [MaxFile](https://maxfile.ro) file uploader
+* Added [DropFile](https://dropfile.to) file uploader
+* Added [VideoBin](https://videobin.org) file uploader (by [@corey-](https://github.com/corey-))
+* Added [Up1](https://up1.ca) file uploader (by [@Upload](https://github.com/Upload))
+* Recent list in tray menu will be saved between sessions
+* Double clicking Regex list entry in "Custom uploaders" tab will try to automatically add correct syntax to URL section
+* Custom uploader test result will also show thumbnail and deletion URLs
+* Added optional force result URL HTTPS setting in Task settings -> Advanced
+* Allow empty text in Twitter image upload
+* Hotkey "Task" dropdown menu is now categorized so it does not fill the screen
+* FFmpeg [video/audio device](https://github.com/rdp/screen-capture-recorder-to-video-windows-free) installation is now optional and install button for it is available in "Screen recording options" window
+* Added active window screen recording (including GIF) hotkeys
+* Both last region and active window screen recording hotkeys won't steal focus now
+* Added hotkeys for all remaining Tools available in main window
+* Added countdown timer for screen recording when auto start timer is configured
 
 ---
 
