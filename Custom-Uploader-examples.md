@@ -416,3 +416,24 @@ These example custom uploader codes can be useful to learn how to use [[Custom U
   "DeletionURL": "https://lut.im/d/$3,real_short$/$2,token$"
 }
 ```
+
+### [vid.me](https://vid.me)
+
+```json
+{
+  "Name": "vid.me",
+  "RequestType": "POST",
+  "RequestURL": "https://api.vid.me/video/upload",
+  "FileFormName": "filedata",
+  "Arguments": {
+    "private": "true"
+  },
+  "ResponseType": "Text",
+  "RegexList": [
+    "\"url\":\"(?<code>\\w+)\""
+  ],
+  "URL": "https://vid.me/$1,code$",
+  "ThumbnailURL": "",
+  "DeletionURL": ""
+}
+```
