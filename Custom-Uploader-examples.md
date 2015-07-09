@@ -101,7 +101,7 @@ These example custom uploader codes can be useful to learn how to use [[Custom U
 }
 ```
 
-### [cubeupload.com](http://cubeupload.com) (Anonymous)
+### [cubeupload.com (Anonymous)](http://cubeupload.com)
 
 ```json
 {
@@ -123,7 +123,7 @@ These example custom uploader codes can be useful to learn how to use [[Custom U
 }
 ```
 
-### [cubeupload.com](http://cubeupload.com) (User)
+### [cubeupload.com (User)](http://cubeupload.com)
 
 ```json
 {
@@ -473,6 +473,51 @@ These example custom uploader codes can be useful to learn how to use [[Custom U
     "\"url\":\"(.+?)\""
   ],
   "URL": "http://a.1339.cf/$1,1$",
+  "ThumbnailURL": "",
+  "DeletionURL": ""
+}
+```
+
+### [teknik.io (File upload)](https://teknik.io)
+
+```json
+{
+  "Name": "teknik.io File upload",
+  "RequestType": "POST",
+  "RequestURL": "https://api.teknik.io/upload/post",
+  "FileFormName": "file",
+  "Arguments": {
+    "get_delete_key": "yes"
+  },
+  "ResponseType": "Text",
+  "RegexList": [
+    "\"delete_key\":\"(?<delKey>\\w+)\"",
+    "\"name\":\"(?<name>\\w+\\.\\w+)\""
+  ],
+  "URL": "https://u.teknik.io/$2,name$",
+  "ThumbnailURL": "",
+  "DeletionURL": "https://u.teknik.io/$2,name$/$1,delKey$"
+}
+```
+
+### [teknik.io (Pastebin)](https://teknik.io)
+
+```json
+{
+  "Name": "teknik.io Pastebin",
+  "RequestType": "POST",
+  "RequestURL": "https://api.teknik.io/paste",
+  "FileFormName": "",
+  "Arguments": {
+    "code": "$input$",
+    "password": "",
+    "title": "%unix"
+  },
+  "ResponseType": "Text",
+  "RegexList": [
+    "\"id\":(?<id>\\d+)"
+  ],
+  "URL": "https://p.teknik.io/$1,id$",
   "ThumbnailURL": "",
   "DeletionURL": ""
 }
