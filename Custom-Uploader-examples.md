@@ -458,3 +458,22 @@ These example custom uploader codes can be useful to learn how to use [[Custom U
   "DeletionURL": ""
 }
 ```
+
+### [1339.cf](http://1339.cf)
+
+```json
+{
+  "Name": "1339.cf",
+  "RequestType": "POST",
+  "RequestURL": "http://1339.cf/upload.php",
+  "FileFormName": "files[]",
+  "Arguments": {},
+  "ResponseType": "Text",
+  "RegexList": [
+    "\"url\":\"(.+?)\""
+  ],
+  "URL": "http://a.1339.cf/$1,1$",
+  "ThumbnailURL": "",
+  "DeletionURL": ""
+}
+```
