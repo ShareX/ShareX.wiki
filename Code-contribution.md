@@ -1,6 +1,6 @@
 ##Code formatting
 
-We are using [CodeMaid](http://www.codemaid.net/) for code formatting. You can import our project settings from [here](https://github.com/ShareX/ShareX/blob/master/CodeMaid.settings). When you press ``Ctrl + S`` to save current file, it will automatically format codes before saving.
+We are using [CodeMaid](http://www.codemaid.net/) for code formatting. You can import our project settings from [here](https://github.com/ShareX/ShareX/blob/master/CodeMaid.config). When you press ``Ctrl + S`` to save current file, it will automatically format codes before saving.
 
 **Tab spacing:** 4 spaces
 
