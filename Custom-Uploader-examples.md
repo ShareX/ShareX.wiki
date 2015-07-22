@@ -522,3 +522,25 @@ These example custom uploader codes can be useful to learn how to use [[Custom U
   "DeletionURL": ""
 }
 ```
+
+### [someimage.com](https://someimage.com)
+
+```json
+{
+  "Name": "someimage.com",
+  "RequestType": "POST",
+  "RequestURL": "https://someimage.com/api/2/image/upload",
+  "FileFormName": "file",
+  "Arguments": {
+    "apikey": "FA424427F03624EC6FE8CFCAD5127C7D",
+    "familysafe": "1"
+  },
+  "ResponseType": "Text",
+  "RegexList": [
+    "\"imageid\":\"(.+?)\""
+  ],
+  "URL": "http://someimage.com/$1,1$",
+  "ThumbnailURL": "",
+  "DeletionURL": ""
+}
+```
