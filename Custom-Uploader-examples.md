@@ -1,3 +1,9 @@
+###This page will replace with:
+
+###https://github.com/ShareX/CustomUploaders
+
+***
+
 You can copy [JSON](https://en.wikipedia.org/wiki/JSON) code from here and in "Destination settings -> Custom uploaders" tab press "Import -> From clipboard" button to import them.
 
 These example custom uploader codes can be useful to learn how to use [[Custom Uploader]].
