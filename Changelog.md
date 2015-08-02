@@ -17,7 +17,7 @@ Note: Every release includes bug fixes. These are not included in the changelog.
 * Multiple file import support e.g. import button used in Custom Uploaders (This feature allows you to import all these uploaders https://github.com/ShareX/CustomUploaders with single click)
 * Added clear Custom Uploaders button
 * Added "TextTaskSaveAsFile" setting in "Task Settings -> Advanced" tab which enabled by default and allows to save all text tasks (clipboard text upload, text drag and drop etc.) as file
-* [CLI](https://en.wikipedia.org/wiki/Command-line_interface) URL upload support (Example: ShareX.exe "https://getsharex.com/img/ShareX_Logo.png")
+* [CLI](https://en.wikipedia.org/wiki/Command-line_interface) URL upload support (Example: ```ShareX.exe "https://getsharex.com/img/ShareX_Logo.png"```)
 
 ---
 
