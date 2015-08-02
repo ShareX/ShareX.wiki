@@ -2,6 +2,25 @@ Note: Every release includes bug fixes. These are not included in the changelog.
 
 ---
 
+[ShareX 10.1.0](https://github.com/ShareX/ShareX/releases/tag/v10.1.0) - 2015-08-02
+
+* Added "Portable mode" option to installer
+* Added [ShareX Greenlight](http://steamcommunity.com/sharedfiles/filedetails/?id=491692781) buttons to main window where you could vote to help us or just hide it permanently
+* When ShareX window minimizes to tray it will now save all settings
+* "Rectangle region capture" renamed to "Region capture"
+* Rounded rectangle, ellipse, triangle, diamond region captures moved to "Region capture" which you can activate them with ```Numpad 1, 2, 3, 4``` keys
+* Added "Copy URL" option for "ToastWindowClickAction" setting in "Task Settings -> Advanced" tab
+* Added tray menu item and hotkey to be able to "Disable/Enable hotkeys"
+* Imgur GIF uploads now use GIFV link
+* Added [LnkU](http://lnku.co), [CoinURL](https://coinurl.com/), [QRnet](http://qr.net/), [VURL](http://vurl.com/), [2gp](http://2.gp/) URL shorteners (by [@DanielMcAssey](https://github.com/DanielMcAssey))
+* Added [Windows modifier](https://en.wikipedia.org/wiki/Windows_key) hotkey support (Because of limitations, instead of holding this modifier you need just press one time for it to add/remove modifier)
+* Multiple file import support e.g. import button used in Custom Uploaders (This feature allows you to import all these uploaders https://github.com/ShareX/CustomUploaders with single click)
+* Added clear Custom Uploaders button
+* Added "TextTaskSaveAsFile" setting in "Task Settings -> Advanced" tab which enabled by default and allows to save all text tasks (clipboard text upload, text drag and drop etc.) as file
+* [CLI](https://en.wikipedia.org/wiki/Command-line_interface) URL upload support (Example: ShareX.exe "https://getsharex.com/img/ShareX_Logo.png")
+
+---
+
 [ShareX 10.0.0](https://github.com/ShareX/ShareX/releases/tag/v10.0.0) - 2015-07-04
 
 * Added [FFmpeg](https://www.ffmpeg.org) GIF encoding support
