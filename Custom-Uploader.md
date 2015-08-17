@@ -80,4 +80,4 @@ In URL textbox, use this syntax: `http://getsharex.com/server/$1,serverid$/image
 
 Result is: `http://getsharex.com/server/41/image/1564561651.jpg`
 
-**You can find more custom uploader examples in here:** [[Custom Uploader examples]]
+**You can find more custom uploader examples in here:** [Custom Uploader examples](https://github.com/ShareX/CustomUploaders)
