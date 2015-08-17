@@ -1,2 +1,3 @@
 ###This page is superseded.
-###Please visit: https://github.com/ShareX/CustomUploaders
+###Please visit:
+###https://github.com/ShareX/CustomUploaders
