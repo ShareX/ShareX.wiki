@@ -12,4 +12,4 @@
 * [[Translation]]
 * [ShareX command line arguments](Command line arguments)
 * [FFmpeg options window](FFmpeg options)
-* [[Custom Uploader examples]]
+* [Custom Uploader examples](https://github.com/ShareX/CustomUploaders)
