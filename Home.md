@@ -4,7 +4,6 @@
 * [How to record screen with FFmpeg?](FFmpeg)
 * [How to capture webpage using browser?](Capture webpages using browser)
 * [How to use Custom Uploader?](Custom Uploader)
-* [Region screen capture tips and hotkeys](Region screen capture)
 
 ##Other stuff
 
