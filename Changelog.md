@@ -8,7 +8,7 @@ Note: Every release includes bug fixes. These are not included in the changelog.
 * Added [ShareX Greenlight](http://steamcommunity.com/sharedfiles/filedetails/?id=491692781) buttons to main window where you could vote to help us or just hide it permanently
 * When ShareX window minimizes to tray it will now save all settings
 * "Rectangle region capture" renamed to "Region capture"
-* Rounded rectangle, ellipse, triangle, diamond region captures moved to "Region capture" which you can activate them with ```Numpad 1, 2, 3, 4``` keys
+* Rounded rectangle, ellipse, triangle, diamond region captures moved to "Region capture" which you can activate them with <kbd>Numpad 1, 2, 3, 4</kbd> keys
 * Added "Copy URL" option for "ToastWindowClickAction" setting in "Task Settings -> Advanced" tab
 * Added tray menu item and hotkey to be able to "Disable/Enable hotkeys"
 * Imgur GIF uploads now use GIFV link
@@ -47,12 +47,12 @@ Note: Every release includes bug fixes. These are not included in the changelog.
 
 [ShareX 9.10.1](https://github.com/ShareX/ShareX/releases/tag/v9.10.1) - 2015-05-17
 
-* Added tips to region capture (```F1``` key will hide/show it)
+* Added tips to region capture (<kbd>F1</kbd> key will hide/show it)
 * Region capture startup time improvement
 * Region capture rectangle info will be shown at the top of the region instead of inside
-* Added coordinate info in region capture under magnifier (pressing ```Ctrl + C``` will copy coordinate to clipboard)
-* Numeric keys will capture the corresponding monitor while in region capture e.g. ```2``` will capture second monitor
-* In region capture ```~``` key will capture monitor where cursor is
+* Added coordinate info in region capture under magnifier (pressing <kbd>Ctrl + C</kbd> will copy coordinate to clipboard)
+* Numeric keys will capture the corresponding monitor while in region capture e.g. <kbd>2</kbd> will capture second monitor
+* In region capture <kbd>~</kbd> key will capture monitor where cursor is
 * WebM changes to improve frame rate and quality
 * Dutch support (by [@wforums](https://github.com/wforums))
 * Amazon S3 authentication v4 support (by [@alanedwardes](https://github.com/alanedwardes))
@@ -61,7 +61,7 @@ Note: Every release includes bug fixes. These are not included in the changelog.
 * Improved Twitter UI in destination settings
 * Added skip message box and default message settings for Twitter
 * Error message boxes for FTP client and Tweet message if valid account is not found
-* In main window list ```Ctrl + C``` and ```Ctrl + X``` will check for shortened url, normal url, and file path to copy in that order. ```Ctrl + Shift + C``` will copy file path.
+* In main window list <kbd>Ctrl + C</kbd> and <kbd>Ctrl + X</kbd> will check for shortened url, normal url, and file path to copy in that order. <kbd>Ctrl + Shift + C</kbd> will copy file path.
 
 ---
 
@@ -176,7 +176,7 @@ Note: Every release includes bug fixes. These are not included in the changelog.
 * Added custom gradient support to Image effects under "Draw text”
 * PushBullet updated to API v2 and is now listed also as a URL sharing service (by [@BallisticLingonberries](https://github.com/BallisticLingonberries))
 * Hotkey to be able to open screenshots folder
-* Name parser support for %yy for 2 digits year
+* Name parser support for ```%yy``` for 2 digits year
 * Screen recording video source can be "None" to allow audio-only recording
 * Actions configuration through external programs support customizing Output Extension to make use of programs such as 7z
 * pomf.se file uploader support
@@ -280,7 +280,7 @@ Note: Every release includes bug fixes. These are not included in the changelog.
 * Added Pushbullet file uploader support (by [@BallisticLingonberries](https://github.com/BallisticLingonberries))
 * Added Amazon S3 file uploader support (by [@alanedwardes](https://github.com/alanedwardes))
 * Added DNS Changer to Tools menu
-* Added %pn (process name of active window) to name parser
+* Added ```%pn``` (process name of active window) to name parser
 * Removed Mega file uploader anonymous upload
 * Minus file uploader improvements
 
@@ -469,7 +469,7 @@ ShareX 6.4.0.220 - 2012-08-10
 
 ShareX 6.3.0.212 - 2012-08-03
 
-* Added new hotkeys to main window, history, image history: Enter = Open URL, Ctrl + Enter = Open file, Ctrl + C = Copy URL, F5 = Refresh
+* Added new hotkeys to main window, history, image history: <kbd>Enter</kbd> = Open URL, <kbd>Ctrl + Enter</kbd> = Open file, <kbd>Ctrl + C</kbd> = Copy URL, <kbd>F5</kbd> = Refresh
 * Added separate name format for active window capture
 * Moved magnifier out of text area
 * Added the option of capturing Active Windows without borders
@@ -580,7 +580,7 @@ ZUploader 3.12 - 2011-05-28
 
 ZUploader 3.8 - 2011-01-02
 
-* 3.8 - Added ClipboardUpload hotkey (Ctrl + Page up)
+* 3.8 - Added ClipboardUpload hotkey <kbd>Ctrl + Page up</kbd>
 * 3.7 - Added upload queue system to limit simultaneous uploads
 
 ---
