@@ -2,6 +2,34 @@ Note: Every release includes bug fixes. These are not included in the changelog.
 
 ---
 
+[ShareX 10.2.0](https://github.com/ShareX/ShareX/releases/tag/v10.2.0) - 2015-09-05
+
+* Added Chrome extension support which will allow uploading selection text, image, video, audio using right click menu (Check "Application settings -> Chrome extension support" for instructions)
+* Added IRC client to tools menu
+* Added Video thumbnailer to tools menu
+* Added Portuguese-Brazil language (by [@athosbr99](https://github.com/athosbr99) & [@RockyTV](https://github.com/RockyTV))
+* Added [Polr](https://project.polr.me) URL shortener (by [@DanielMcAssey](https://github.com/DanielMcAssey))
+* Added [OneTimeSecret](https://onetimesecret.com) text uploader (by [@DanielMcAssey](https://github.com/DanielMcAssey))
+* Added [SomeImage](https://someimage.com) image uploader (by [@DanielMcAssey](https://github.com/DanielMcAssey))
+* Parameter support for few file naming macros (%i{n} Adds 0 padding, %rn{n} random number digits, %ra random alphanumeric digits) (by [@davidruhmann](https://github.com/davidruhmann))
+* Added keyboard support in region capture for creating regions so that way you don't need to use mouse (<kbd>Insert</kbd> Start/Stop selection, <kbd>Delete</kbd> Cancel selection) (by [@davidruhmann](https://github.com/davidruhmann))
+* Added option to use “after capture tasks” in file uploads which will allow using file related tasks such as "Perform actions" (In Task settings -> Advanced tab)
+* Added custom sound support (In Task settings -> Advanced tab)
+* Snap to preset sizes support for region capture (Hold <kbd>Alt</kbd> modifier while dragging region)
+* Added customizable single left click action for tray icon, default is "Capture region" also you can select "None" for be able to disable it (In Application settings -> Advanced tab)
+* Option to only save to history when URL is not empty (In Task settings -> Advanced tab)
+* Added right click menu to screen recording tray icon to be able to abort recording in case abort button not visible in screen
+* When opening image editor it will check if clipboard contains image and ask if you would like to load it
+* Added region capture border glowing for non-active regions
+* Added Imgur GIFV URL option
+* Added optional square magnifier option
+* In main window list <kbd>Shift + Delete</kbd> will delete file locally
+* Added separate show cursor setting for screen recording
+* "Post capture tasks" and "Before upload" windows will show custom uploaders with their names
+* Removed "Portable mode" from installer instead added Portable zip file to release section
+
+---
+
 [ShareX 10.1.0](https://github.com/ShareX/ShareX/releases/tag/v10.1.0) - 2015-08-02
 
 * Added "Portable mode" option to installer
