@@ -1,8 +1,8 @@
 ## If you are using Chrome
 
 * Install one of the Chrome extensions:
-** Webpage Screenshot extention https://chrome.google.com/webstore/detail/webpage-screenshot/ckibcdccnfeookdmbahgiakhnjcddpki
-** Full Page Screen Capture https://chrome.google.com/webstore/detail/fdpohaocaechififmbbbbbknoalclacl
+* * Webpage Screenshot extention https://chrome.google.com/webstore/detail/webpage-screenshot/ckibcdccnfeookdmbahgiakhnjcddpki
+* * Full Page Screen Capture https://chrome.google.com/webstore/detail/fdpohaocaechififmbbbbbknoalclacl
 
 * Capture All page screenshot 
 
