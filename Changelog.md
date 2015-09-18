@@ -2,6 +2,16 @@ Note: Every release includes bug fixes. These are not included in the changelog.
 
 ---
 
+[ShareX 10.2.5](https://github.com/ShareX/ShareX/releases/tag/v10.2.5) - 2015-09-18
+
+* Update notification window will be minimized in taskbar and flash instead of showing on screen when new update is available while ShareX is already open
+* Windows & Chrome related settings are moved to Application settings -> Integration tab
+* FFmpeg recording timer will only start when recording is started instead of FFmpeg is started so that way it will accurately show duration of video
+* While recording if something unexpected happened and FFmpeg is not responding to stop command then pressing "Stop" button third time will force close it
+* While uploading any file it is now possible to open file from right click menu without having to wait until upload to complete
+
+---
+
 [ShareX 10.2.0](https://github.com/ShareX/ShareX/releases/tag/v10.2.0) - 2015-09-05
 
 * Added Chrome extension support which will allow uploading selection text, image, video, audio using right click menu (Check "Application settings -> Chrome extension support" for instructions)
