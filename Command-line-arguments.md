@@ -38,7 +38,7 @@ This will execute your custom hotkey with the matching description.
 
 This command must be used together with file or URL path. Upload will use this task setting. Only first matched task command will be used and rest will be ignored. Position of task command doesn't matter.
 
-Example: `"C:\ShareX.png" -Task "Upload to Imgur"`
+Example: `"C:\ShareX.png" -task "Upload to Imgur"`
 
 ### -autoclose
 
