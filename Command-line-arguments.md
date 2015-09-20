@@ -1,6 +1,6 @@
-### "filepath"
+### "File or URL path"
 
-Uploads file. You can use multiple file paths for be able to upload multiple files in same time.
+If it is file path then upload it, if it is URL then download it and upload it. You can use multiple paths for be able to upload multiple files in same time.
 
 ### -multi or -m
 
@@ -8,11 +8,11 @@ Allows ShareX to load multiple instances. By default it is not possible to open 
 
 ### -portable or -p
 
-Loads ShareX in portable mode. In portable mode, the application will create a folder (if it doesn't exist already) in its startup path to save configuration files and images.
+Loads ShareX in portable mode. In portable mode, the application will create a folder named "ShareX" (if it doesn't exist already) in its startup path to save configuration files and images.
 
 ### -silent or -s
 
-Loads ShareX to tray without showing the main window.
+Loads ShareX to tray without showing the main window. Only if "Show tray icon" setting is enabled.
 
 ### -sandbox
 
@@ -33,6 +33,12 @@ You can execute your workflows (hotkey tasks) using their descriptions.
 Example: `-workflow "Capture rectangle region & annotate"`
 
 This will execute your custom hotkey with the matching description.
+
+### -task "Hotkey description"
+
+This command must be used together with file or URL path. Upload will use this task setting. Only first matched task command will be used and rest will be ignored. Position of task command doesn't matter.
+
+Example: `"C:\ShareX.png" -Task "Upload to Imgur"`
 
 ### -autoclose
 
