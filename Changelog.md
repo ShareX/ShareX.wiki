@@ -2,6 +2,19 @@ Note: Every release includes bug fixes. These are not included in the changelog.
 
 ---
 
+[ShareX 10.3.0](https://github.com/ShareX/ShareX/releases/tag/v10.3.0) - 2015-10-02
+
+* Added scrolling capture to Capture menu
+* Added image combiner to Tools menu
+* Added temporary button to main window which opens [ShareX page on Steam](http://store.steampowered.com/app/400040/)
+* Added edit button near each hotkey in hotkey settings window to make it obvious that task settings of each hotkey is possible to edit
+* Added more name patterns (Task settings -> Upload tab) and categories for context menu of it (by [@davidruhmann](https://github.com/davidruhmann))
+* Added hidden window option to actions (by [@atillabyte](https://github.com/atillabyte))
+* Added ```-Task "Hotkey description"``` [CLI](https://en.wikipedia.org/wiki/Command-line_interface) command to be able to do upload using CLI with specific task settings
+* Added Changelog button to both update notification message box and about window
+
+---
+
 [ShareX 10.2.5](https://github.com/ShareX/ShareX/releases/tag/v10.2.5) - 2015-09-18
 
 * Update notification window will be minimized in taskbar and flash instead of showing on screen when new update is available while ShareX is already open
