@@ -45,3 +45,7 @@ Example: `"C:\ShareX.png" -task "Upload to Imgur"`
 After all tasks are completed ShareX will close automatically.
 
 For example it can be used to upload two images at the same time and then close ShareX after all uploads are finished.
+
+### -nohotkeys
+
+Disables hotkey registration on ShareX startup.
