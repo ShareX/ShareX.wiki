@@ -2,6 +2,35 @@ Note: Every release includes bug fixes. These are not included in the changelog.
 
 ---
 
+[ShareX 10.4.0](https://github.com/ShareX/ShareX/releases/tag/v10.4.0) - 2015-11-21
+
+* Added Russian language support (by [@L1Q](https://github.com/L1Q))
+* Added Vietnamese language support (by [@thanhpd](https://github.com/thanhpd))
+* Added [Pomf](https://github.com/nokonoko/Pomf) file uploader clones support (defaults to pomf.cat)
+* Added [Seafile](https://www.seafile.com) file uploader (by [@zikeji](https://github.com/zikeji))
+* Added [Uguu](https://uguu.se) file uploader
+* Updated Lambda API and added result link options (by [@mstojcevich](https://github.com/mstojcevich))
+* Added file name field to "Post capture tasks" window
+* Added rectangle drawing support to Region (Annotate) (it has 3 modes now: Capture, Rectangle drawing, Pen drawing)
+* Improvements in UI and hotkey tips for Region (Annotate)
+* Added auto upload, auto close, scroll to top method options for Scrolling capture
+* Separated Scrolling capture window -> Capture tab to 3 groups (Before capture, While capturing, After capture) for it to be more easily understandable
+* Added headers support and location header response option to custom uploaders
+* Added show most recent link first setting
+* Added warning icons for unsupported WebM audio codecs and slow x264 presets
+* Added debug menu to tray menu
+* Having empty file with the file name "Portable" in the same folder as ShareX.exe will make ShareX portable
+* In portable mode, ShareX auto updater will open download URL of portable ShareX version in browser
+* Added ```Show "Upload with ShareX" button in Windows Explorer context menu``` option to ShareX setup
+* When hotkeys are disabled all hotkeys except "Enable/Disable hotkeys" hotkey will be unregistered (by [@mpistrich](https://github.com/mpistrich))
+* If saving image fails during an after capture task "Save image to file as...", then save dialog will reopen (by [@mpistrich](https://github.com/mpistrich))
+* Added area info for cursor hover area in "Region (Windows & controls)" mode
+* In default clipboard image copy, background will be filled with white because alpha channel is not supported
+* Logs will save instantly in separate thread now instead of waiting for ShareX to close
+* Show the application name that could cause the hotkey conflict when ShareX fails to register hotkeys
+
+---
+
 [ShareX 10.3.0](https://github.com/ShareX/ShareX/releases/tag/v10.3.0) - 2015-10-02
 
 * Added scrolling capture to Capture menu
