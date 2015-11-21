@@ -19,7 +19,7 @@ Note: Every release includes bug fixes. These are not included in the changelog.
 * Added show most recent link first setting
 * Added warning icons for unsupported WebM audio codecs and slow x264 presets
 * Added debug menu to tray menu
-* Having empty file with the file name "Portable" in the same folder as ShareX.exe will make ShareX portable
+* Having empty file with the file name ```Portable``` in the same folder as ShareX.exe will make ShareX portable
 * In portable mode, ShareX auto updater will open download URL of portable ShareX version in browser
 * Added ```Show "Upload with ShareX" button in Windows Explorer context menu``` option to ShareX setup
 * When hotkeys are disabled all hotkeys except "Enable/Disable hotkeys" hotkey will be unregistered (by [@mpistrich](https://github.com/mpistrich))
