@@ -6,8 +6,8 @@ Note: Every release includes bug fixes. These are not included in the changelog.
 
 * Added Russian language support (by [@L1Q](https://github.com/L1Q))
 * Added Vietnamese language support (by [@thanhpd](https://github.com/thanhpd))
-* Added support for [Pomf](https://github.com/nokonoko/Pomf) file uploader clones with 16 clones predefined + ability to setup your own (default is pomf.cat)
 * Added [Seafile](https://www.seafile.com) file uploader (by [@zikeji](https://github.com/zikeji))
+* Added support for [Pomf](https://github.com/nokonoko/Pomf) file uploader clones with 17 clones predefined and ability to setup your own (default is pomf.cat)
 * Added [Uguu](https://uguu.se) file uploader
 * Updated Lambda API and added result link options (by [@mstojcevich](https://github.com/mstojcevich))
 * Added file name field to "Post capture tasks" window
