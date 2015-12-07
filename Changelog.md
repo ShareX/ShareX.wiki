@@ -128,7 +128,7 @@ Note: Every release includes bug fixes. These are not included in the changelog.
 * Added [MaxFile](https://maxfile.ro) file uploader
 * Added [DropFile](https://dropfile.to) file uploader
 * Added [VideoBin](https://videobin.org) file uploader (by [@corey-](https://github.com/corey-))
-* Added [Up1](https://up1.ca) file uploader (by [@Upload](https://github.com/Upload))
+* Added [Up1](https://up1.ca) file uploader (by [@Upload](https://github.com/Upload) developers)
 * Recent list in tray menu will be saved between sessions
 * Double clicking Regex list entry in "Custom uploaders" tab will try to automatically add correct syntax to URL section
 * Custom uploader test result will also show thumbnail and deletion URLs
