@@ -2,6 +2,24 @@ Note: Every release includes bug fixes. These are not included in the changelog.
 
 ---
 
+[ShareX 10.5.0](https://github.com/ShareX/ShareX/releases/tag/v10.5.0) - 2015-12-07
+
+* Added [Streamable](https://streamable.com) video uploader support (by [@streamablevideo](https://github.com/streamablevideo) developers)
+* Moved "Show after capture window" and "Show before upload window" to "After capture tasks" menu in main window
+* Moved "Show after upload window" to "After upload tasks" menu in main window
+* Added "After upload" tab and image size label to "After capture" window
+* Default hotkey for <kbd>Ctrl + Print Screen</kbd> changed to "Capture region (Windows and controls)"
+* Added [JSON](https://en.wikipedia.org/wiki/JSON) and [XML](https://en.wikipedia.org/wiki/XML) response parsing support to custom uploaders using [JsonPath](http://goessner.net/articles/JsonPath/) and [XPath](http://www.w3schools.com/xsl/xpath_syntax.asp) syntax
+* Added "Add syntax" button for [Regex](https://en.wikipedia.org/wiki/Regular_expression) section in custom uploaders
+* Canceling save as dialog will still continue uploading instead of stopping the task
+* Pomf "Test all" button will show upload times
+* All active tasks will now be terminated when ShareX is exiting so while uploading if you try to exit ShareX it won't wait for uploading to complete
+* Settings will save to filename.json.temp file first and then remove temp extension after successful save to make sure saved file is not corrupted
+* Pressing <kbd>Esc</kbd> will close main window and after capture window
+* Added shadow to "Region (Annotate)" rectangle drawing
+
+---
+
 [ShareX 10.4.0](https://github.com/ShareX/ShareX/releases/tag/v10.4.0) - 2015-11-21
 
 * Added Russian language support (by [@L1Q](https://github.com/L1Q))
