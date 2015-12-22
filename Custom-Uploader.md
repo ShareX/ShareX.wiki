@@ -49,11 +49,11 @@ language | csharp
 
 If URL textbox is empty then `Response text` or `Redirection URL` will be automatically used.
 
-### Regex from response & URL sections
+### Regex & URL sections
 
 ----
 
-**Note:**
+**Important note:**
 
 **You don't need to add [Regex](https://en.wikipedia.org/wiki/Regular_expression) syntax manually to URL text box anymore, you can use new `Add syntax to URL field` button to automatically guess and add it, but of course still you need to write [Regex](https://en.wikipedia.org/wiki/Regular_expression) yourself.**
 
@@ -67,15 +67,15 @@ In URL section, to be able to use regex results you must use this syntax:
 
 `$regex:n$` this syntax means from Regex list get index (index means order in list) `n` result. So `n` must be number and first item in list is 1.
 
-**Example:** `$1$` means get first regex result from list.
+**Example:** `$regex:1$` means get first regex result from list.
 
 You can also get group results from regex using this syntax:
 
-`$n,name$` this syntax means from Regex list get index `n` result with `name` group. Group name can be index or text.
+`$regex:n,name$` this syntax means from Regex list get index `n` result with `name` group. Group name can be index or text.
 
-**Example:** `$2,3$` means second regex in list and third group in regex result.
+**Example:** `$regex:2,3$` means second regex in list and third group in regex result.
 
-**Example 2:** `$1,thumbnail$` this code means first regex in list and `thumbnail` named group in regex result.
+**Example 2:** `$regex:1,thumbnail$` this code means first regex in list and `thumbnail` named group in regex result.
 
 For example if we have this [JSON](https://en.wikipedia.org/wiki/JSON) response:
 
@@ -94,6 +94,6 @@ You can use two regex (first regex using named group, second regex using numbere
 
 `"filename": "(.+)"`
 
-In URL textbox, use this syntax: `http://example.com/server/$1,serverid$/image/$2,1$`
+In URL textbox, use this syntax: `http://example.com/server/$regex:1,serverid$/image/$regex:2,1$`
 
 Result is: `http://example.com/server/41/image/1564561651.jpg`
