@@ -2,6 +2,22 @@ Note: Every release includes bug fixes. These are not included in the changelog.
 
 ---
 
+[ShareX 10.6.0](https://github.com/ShareX/ShareX/releases/tag/v10.6.0) - 2016-01-09
+
+* ShareX can automatically detect window where your cursor is during region capture and use that window title (%t) or process name (%pn) in file naming
+* Added [s-ul](https://s-ul.eu) file uploader (by [@corin12355](https://github.com/corin12355))
+* Added optional early URL copy support. That way ShareX can copy URL before actual upload to [FTP](https://en.wikipedia.org/wiki/File_Transfer_Protocol) or [Dropbox](https://www.dropbox.com/) (In task settings -> advanced tab)
+* Custom uploader export will ignore empty settings to give more compact [JSON](https://en.wikipedia.org/wiki/JSON) output
+* Custom uploader "Add syntax" buttons will add syntax to last selected URL text box
+* Added [PortableApps support](http://portableapps.com/node/53465)
+* Added text conversions tab to "Hash check" window which will allow you to convert text to [binary](https://en.wikipedia.org/wiki/Binary_number), [hexadecimal](https://en.wikipedia.org/wiki/Hexadecimal), [ASCII](https://en.wikipedia.org/wiki/ASCII), [base64](https://en.wikipedia.org/wiki/Base64) or hash
+* Microsoft .NET framework clipboard operations can't copy/get image with transparency (alpha channel) therefore added [PNG](https://en.wikipedia.org/wiki/Portable_Network_Graphics) and 32 bit [DIB](https://en.wikipedia.org/wiki/BMP_file_format) copy/get support which will retain transparency of images in clipboard operations
+* ShareX will force refresh prematurely expired Imgur tokens and retry uploading
+* "Capture region" now works as "Capture region (Windows & controls)" by default and it is possible to disable extra "Windows & controls" features
+* Removed IRC client tool
+
+---
+
 [ShareX 10.5.0](https://github.com/ShareX/ShareX/releases/tag/v10.5.0) - 2015-12-07
 
 * Added [Streamable](https://streamable.com) video uploader support (by [@streamablevideo](https://github.com/streamablevideo) developers)
