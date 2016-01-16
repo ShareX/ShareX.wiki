@@ -2,6 +2,12 @@ Note: Every release includes bug fixes. These are not included in the changelog.
 
 ---
 
+[Commits](https://github.com/ShareX/ShareX/commits/master)
+
+*  Support [special folder](https://msdn.microsoft.com/en-us/library/system.environment.specialfolder(v=vs.110).aspx) parameters for all folder paths so that screenshots folder path can be configured for instance as ```%MyPictures%\Screenshots```
+
+---
+
 [ShareX 10.6.0](https://github.com/ShareX/ShareX/releases/tag/v10.6.0) - 2016-01-09
 
 * ShareX can automatically detect window where your cursor is during region capture and use that window title (%t) or process name (%pn) in file naming
