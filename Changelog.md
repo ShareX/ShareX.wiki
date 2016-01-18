@@ -8,7 +8,7 @@ Note: Every release includes bug fixes. These are not included in the changelog.
 * If the user has not changed previous default value of a window name pattern setting then it will be reset to the new default value which uses ```%pn``` (process name) instead of ```%t``` (window title); people who have already modified it won't be affected (you can always customize the file name via ```Task settings window -> File naming tab```)
 * Alternative clipboard copy method is now disabled by default because a few applications have been causing issues with it e.g. Skype
 * QR code window will auto detect a URL in the clipboard and show its QR code on startup (by [@Scrxtchy](https://github.com/Scrxtchy))
-* Support [special folder](https://msdn.microsoft.com/en-us/library/system.environment.specialfolder(v=vs.110).aspx) parameters so that screenshots folder path can be configured for instance as ```%MyPictures%\Screenshots```
+* Support [special folder](https://msdn.microsoft.com/en-us/library/system.environment.specialfolder(v=vs.110).aspx) parameters so that for instance, screenshots folder path can be configured as ```%MyPictures%\Screenshots```
 * Use proper tray icon size in high [DPI](https://en.wikipedia.org/wiki/Dots_per_inch)
 
 ---
