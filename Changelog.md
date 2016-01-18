@@ -9,7 +9,6 @@ Note: Every release includes bug fixes. In most cases, these are not included in
 * Alternative clipboard copy method is now disabled by default because a few applications have been causing issues with it e.g. Skype
 * QR code window will auto detect a URL in the clipboard and show its QR code on startup (by [@Scrxtchy](https://github.com/Scrxtchy))
 * Support [special folder](https://msdn.microsoft.com/en-us/library/system.environment.specialfolder(v=vs.110).aspx) parameters so that for instance, screenshots folder path can be configured as ```%MyPictures%\Screenshots```
-* Use proper tray icon size in high [DPI](https://en.wikipedia.org/wiki/Dots_per_inch)
 
 ---
 
