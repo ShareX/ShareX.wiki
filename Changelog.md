@@ -2,6 +2,21 @@ Note: Every release includes bug fixes. In most cases, these are not included in
 
 ---
 
+[ShareX 10.7.0](https://github.com/ShareX/ShareX/releases/tag/v10.7.0) - 2016-02-21
+
+* Added "Show quick tasks menu" to after capture tasks which allows quickly selecting tasks with a customizable menu
+* Added "Export / Import" tab to "Application settings" window which allows exporting compressed backup of settings, history, logs and import them without requiring ShareX to restart
+* Added window for "Directory indexer" tool which allows previewing or changing settings before upload
+* Directory indexer improvements to support html5 compliance, new settings and index methods
+* Added [Chevereto](https://chevereto.com) preset uploaders list, it will be defaulted to [UltraIMG](http://ultraimg.com)
+* Added [vgy.me](https://vgy.me) account support and using https links
+* Added direct link support for [someimage.com](https://someimage.com) (by [@jevanpipitone](https://github.com/jevanpipitone))
+* Added "Show file in explorer" after capture task which opens folder with file selected in it (by [@junderhill](https://github.com/junderhill))
+* Use [native FFmpeg AAC encoder](https://trac.ffmpeg.org/wiki/Encode/AAC#NativeFFmpegAACencoder) because [libvo_aacenc](https://trac.ffmpeg.org/wiki/Encode/AAC#libvo_aacenc) removed in latest FFmpeg builds
+* Added "Hide columns" option to main window right click menu
+
+---
+
 [ShareX 10.6.1](https://github.com/ShareX/ShareX/releases/tag/v10.6.1) - 2016-01-18
 
 * In update notification window if user presses the "No" button then ShareX will not check for updates for another 24 hours
