@@ -2,6 +2,19 @@ Note: Every release includes bug fixes. In most cases, these are not included in
 
 ---
 
+[ShareX 10.8.0](https://github.com/ShareX/ShareX/releases/tag/v10.8.0) - 2016-03-10
+
+* Added recent items support to main window list (You can disable this feature or change how many number of items to show from `Application settings window -> History tab`)
+* Added automatically assigned icons for quick task menu items
+* Added continue button to quick task menu to use current task settings
+* History window layout and filtering improvements
+* Image history performance improvement to load faster
+* Added open history & open image history hotkeys
+* Added [Imgland](http://imgland.net) image uploader (by [@jibcore](https://github.com/jibcore))
+* Save settings to file when tray menu is closed
+
+---
+
 [ShareX 10.7.0](https://github.com/ShareX/ShareX/releases/tag/v10.7.0) - 2016-02-21
 
 * Added "Show quick tasks menu" to after capture tasks which allows quickly selecting tasks with a customizable menu
