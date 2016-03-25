@@ -2,6 +2,20 @@ Note: Every release includes bug fixes. In most cases, these are not included in
 
 ---
 
+[ShareX 10.9.0](https://github.com/ShareX/ShareX/releases/tag/v10.9.0) - 2016-03-25
+
+* Added [Openload](https://openload.co) file uploader (by [@Bluecodelf](https://github.com/Bluecodelf))
+* Removed [Copy](http://copy.com) file uploader because [service is discontinued](https://blog.barracuda.com/2016/02/01/message-from-gm-of-storage/)
+* Update [Greenshot image editor](https://github.com/greenshot/greenshot) to 1.2.9 version (by [@campbeb](https://github.com/campbeb))
+* Single instance improvements to support multiple file upload from Windows Explorer properly (by [@campbeb](https://github.com/campbeb))
+* Added raw URL option to Pastebin and GitHub Gist
+* Moved Quick task menu’s "Continue" button to top of the menu
+* Added AcceptInvalidSSLCertificates option to `Application settings -> Advanced tab` which can be used by people who using self signed certificates
+* File name pattern will be applied to "Upload from URL" method too
+* Will not show window/control hover areas anymore in screen color picker
+
+---
+
 [ShareX 10.8.0](https://github.com/ShareX/ShareX/releases/tag/v10.8.0) - 2016-03-10
 
 * Added recent items support to main window list (You can disable this feature or change how many number of items to show from `Application settings window -> History tab`)
