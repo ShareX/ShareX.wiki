@@ -2,7 +2,7 @@ Note: Every release includes bug fixes. In most cases, these are not included in
 
 ---
 
-[ShareX 10.9.0](https://github.com/ShareX/ShareX/releases/tag/v10.9.0) - 2016-03-25
+[ShareX 10.9.1](https://github.com/ShareX/ShareX/releases/tag/v10.9.1) - 2016-03-25
 
 * Removed [Copy](http://copy.com) file uploader because [service is discontinued](https://blog.barracuda.com/2016/02/01/message-from-gm-of-storage/)
 * Update [Greenshot image editor](https://github.com/greenshot/greenshot) to 1.2.9 version (by [@campbeb](https://github.com/campbeb))
