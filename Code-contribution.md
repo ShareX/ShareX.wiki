@@ -96,7 +96,7 @@ Both service class and uploader class should be in same file (Example: `Imgur.cs
 
 ---
 
-You can store uploader settings in `ShareX.UploadersLib/UploadersConfig.cs` which is accessible with `Program.UploadersConfig.YourSettingName` in ShareX project.
+You can store uploader settings in `ShareX.UploadersLib/UploadersConfig.cs`.
 
 ```C#
 public class UploadersConfig : SettingsBase<UploadersConfig>
@@ -112,7 +112,7 @@ public class UploadersConfig : SettingsBase<UploadersConfig>
 }
 ```
 
-If config need to be set by user then in `ShareX.UploadersLib/Forms/UploadersConfigForm.cs` form create new tab for your uploader. You can use `Config` variable for be able to reach your uploader settings.
+If uploader settings need to be configurable by user then in `ShareX.UploadersLib/Forms/UploadersConfigForm.cs` form create new tab for your uploader.
 
 ```C#
 public void LoadSettings(UploadersConfig uploadersConfig)
