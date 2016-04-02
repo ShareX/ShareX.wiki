@@ -1,4 +1,4 @@
-##Code formatting
+## Code formatting
 
 We are using [CodeMaid](http://www.codemaid.net/) for code formatting. You can import our project settings from [here](https://github.com/ShareX/ShareX/blob/master/CodeMaid.config). When you press ``Ctrl + S`` to save current file, it will automatically format codes before saving.
 
@@ -6,18 +6,21 @@ We are using [CodeMaid](http://www.codemaid.net/) for code formatting. You can i
 
 **New line:** CR + LF (Windows)
 
-##How to create a new uploader
+## How to create a new uploader
 
-Best way to understand how to make a new uploader is by going through existing uploader classes and doing right click "Find All References" in class name etc. There are many example uploaders and you can probably copy paste majority of codes from them and understand how things works.
+Best way to understand how to make a new uploader is by going through existing uploader classes and checking how these uploaders work. There are many example uploaders and you can probably copy paste majority of codes from them when creating new uploader.
 
-In UploadersLib project, create a new uploader class file in the folder according to uploader type (ImageUploaders, TextUploaders, FileUploaders, URLShorteners). Inherit uploader according to uploader type (ImageUploader, TextUploader, FileUploader, URLShortener).
+---
+
+In `ShareX.UploadersLib` project, create a new uploader class file in the folder according to uploader type (ImageUploaders, TextUploaders, FileUploaders, URLShorteners). Inherit uploader according to uploader type (ImageUploader, TextUploader, FileUploader, URLShortener).
 
 ```C#
-namespace UploadersLib.FileUploaders
+namespace ShareX.UploadersLib.ImageUploaders
 {
-    public sealed class AmazonS3 : FileUploader
+    ...
+
+    public sealed class Imgur : ImageUploader, IOAuth2
     {
-        ...
         public override UploadResult Upload(Stream stream, string fileName)
         {
             ...
@@ -26,69 +29,145 @@ namespace UploadersLib.FileUploaders
 }
 ```
 
-After uploader class is ready, add uploader name to `UploadersLib/Enum.cs` (ImageDestination, TextDestination, FileDestination, UrlShortenerType)
+---
+
+After uploader class is ready, add uploader name to `ShareX.UploadersLib/Enum.cs` (ImageDestination, TextDestination, FileDestination, UrlShortenerType)
 
 ```C#
-[Description("File uploaders"), DefaultValue(FileDestination.Dropbox)]
-public enum FileDestination
+public enum ImageDestination
 {
     ...
-    [Description("Amazon S3")]
-    AmazonS3,
+    [Description("Imgur")]
+    Imgur,
     ...
 }
 ```
 
-In `ShareX/UploadTask.cs` have these methods to do upload: UploadImage, UploadText, UploadFile, ShortenURL, ShareURL. Inside these methods have switch(destination enum) statement and you need to create instance of your uploader there.
+---
+
+Also need to create uploader service class which will be used by ShareX to initiate uploader class and check config to enable/disable destination.
 
 ```C#
-switch (fileDestination)
+namespace ShareX.UploadersLib.ImageUploaders
 {
+    public class ImgurImageUploaderService : ImageUploaderService
+    {
+        public override ImageDestination EnumValue { get; } = ImageDestination.Imgur;
+
+        public override bool CheckConfig(UploadersConfig config)
+        {
+            return config.ImgurAccountType == AccountType.Anonymous || OAuth2Info.CheckOAuth(config.ImgurOAuth2Info);
+        }
+
+        public override ImageUploader CreateUploader(UploadersConfig config, TaskReferenceHelper taskInfo)
+        {
+            if (config.ImgurOAuth2Info == null)
+            {
+                config.ImgurOAuth2Info = new OAuth2Info(APIKeys.ImgurClientID, APIKeys.ImgurClientSecret);
+            }
+
+            return new Imgur(config.ImgurOAuth2Info)
+            {
+                UploadMethod = config.ImgurAccountType
+            };
+        }
+    }
+
     ...
-    case FileDestination.AmazonS3:
-        fileUploader = new AmazonS3(Program.UploadersConfig.AmazonS3Settings);
-        break;
-    ...
+
+    public sealed class Imgur : ImageUploader, IOAuth2
+    {
+        ...
+    }
 }
 ```
 
-You can store uploader settings in `UploadersLib/UploadersConfig.cs` which is accessible with `Program.UploadersConfig.YourSettingName` in ShareX project.
+`EnumValue` must be assigned so ShareX can know this service belong to which uploader.
+
+`CheckConfig` function is used to check validation of config. Example if account type was user and if account info was empty then destination will be disabled in destinations menu.
+
+`CreateUploader` function is used by ShareX task system to initiate uploader class with config.
+
+Both service class and uploader class should be in same file (Example: `Imgur.cs`) for consistency with other uploaders.
+
+---
+
+You can store uploader settings in `ShareX.UploadersLib/UploadersConfig.cs` which is accessible with `Program.UploadersConfig.YourSettingName` in ShareX project.
 
 ```C#
 public class UploadersConfig : SettingsBase<UploadersConfig>
 {
     ...
-    // Amazon S3
 
-    public AmazonS3Settings AmazonS3Settings = new AmazonS3Settings()
-    {
-        ObjectPrefix = "ShareX/%y/%mo",
-        UseReducedRedundancyStorage = true
-    };
+    // Imgur
+
+    public AccountType ImgurAccountType = AccountType.Anonymous;
+    public OAuth2Info ImgurOAuth2Info = null;
+
     ...
 }
 ```
 
-If config need to be set by user then in `UploadersLib/Forms/UploadersConfigForm.cs` form create new tab for your uploader. You can use `Config` variable for be able to reach your uploader settings.
+If config need to be set by user then in `ShareX.UploadersLib/Forms/UploadersConfigForm.cs` form create new tab for your uploader. You can use `Config` variable for be able to reach your uploader settings.
 
 ```C#
 public void LoadSettings(UploadersConfig uploadersConfig)
 {
     ...
-    // Amazon S3
-    
-    txtAmazonS3AccessKey.Text = Config.AmazonS3Settings.AccessKeyID;
-    txtAmazonS3SecretKey.Text = Config.AmazonS3Settings.SecretAccessKey;
+
+    // Imgur
+
+    oauth2Imgur.Enabled = Config.ImgurAccountType == AccountType.User;
+
+    if (OAuth2Info.CheckOAuth(Config.ImgurOAuth2Info))
+    {
+        oauth2Imgur.Status = OAuthLoginStatus.LoginSuccessful;
+        btnImgurRefreshAlbumList.Enabled = true;
+    }
+
+    atcImgurAccountType.SelectedAccountType = Config.ImgurAccountType;
+
     ...
 }
+
 ...
-private void txtAmazonS3AccessKey_TextChanged(object sender, EventArgs e)
+
+private void atcImgurAccountType_AccountTypeChanged(AccountType accountType)
 {
-    Config.AmazonS3Settings.AccessKeyID = txtAmazonS3AccessKey.Text;
+    Config.ImgurAccountType = accountType;
+    oauth2Imgur.Enabled = Config.ImgurAccountType == AccountType.User;
 }
 
-private void txtAmazonS3SecretKey_TextChanged(object sender, EventArgs e)
+private void oauth2Imgur_OpenButtonClicked()
 {
-    Config.AmazonS3Settings.SecretAccessKey = txtAmazonS3SecretKey.Text;
+    ImgurAuthOpen();
+}
+
+private void oauth2Imgur_CompleteButtonClicked(string code)
+{
+    ImgurAuthComplete(code);
+}
+
+private void oauth2Imgur_ClearButtonClicked()
+{
+    Config.ImgurOAuth2Info = null;
+}
+
+private void oauth2Imgur_RefreshButtonClicked()
+{
+    ImgurAuthRefresh();
+}
+```
+
+Also don't forget to add service icon file to `ShareX.UploadersLib\Favicons` folder and add it to "ShareX.UploadersLib" project resources. Then you can set icon of tab using this code:
+
+```C#
+private void FormSettings()
+{
+    ...
+
+    AddIconToTab(tpImgur, Resources.Imgur);
+
+    ...
 }
 ```
