@@ -159,7 +159,7 @@ private void oauth2Imgur_RefreshButtonClicked()
 }
 ```
 
-Also don't forget to add service icon file to `ShareX.UploadersLib\Favicons` folder and add it to "ShareX.UploadersLib" project resources. Then you can set icon of tab using this code:
+Also don't forget to add service icon file to `ShareX.UploadersLib\Favicons` folder and add it to `ShareX.UploadersLib` project resources. Then you can set icon of tab using this code:
 
 ```C#
 private void FormSettings()
