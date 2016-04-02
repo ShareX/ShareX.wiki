@@ -24,6 +24,10 @@ namespace ShareX.UploadersLib.ImageUploaders
         public override UploadResult Upload(Stream stream, string fileName)
         {
             ...
+
+            UploadResult result = UploadData(stream, "https://api.imgur.com/3/image", fileName, "image", args, headers);
+
+            ...
         }
     }
 }
