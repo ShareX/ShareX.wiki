@@ -8,7 +8,7 @@ We are using [CodeMaid](http://www.codemaid.net/) for code formatting. You can i
 
 ## How to create a new uploader
 
-Best way to understand how to make a new uploader is by going through existing uploader classes and checking how these uploaders work. There are many example uploaders and you can probably copy paste majority of codes from them when creating new uploader.
+Best way to understand how to make a new uploader is by going through existing uploader classes and checking how these uploaders work. There are many example uploaders and you can probably copy & paste majority of codes from them when creating new uploader.
 
 ---
 
@@ -86,9 +86,9 @@ namespace ShareX.UploadersLib.ImageUploaders
 }
 ```
 
-`EnumValue` must be assigned so ShareX can know this service belong to which uploader.
+`EnumValue` must be assigned so ShareX can know this service belongs to which uploader.
 
-`CheckConfig` function is used to check validation of config. Example if account type was user and if account info was empty then destination will be disabled in destinations menu.
+`CheckConfig` function is used to check validation of config. For example if account type was user and if account info was empty then destination will be disabled in destinations menu.
 
 `CreateUploader` function is used by ShareX task system to initiate uploader class with config.
 
@@ -112,7 +112,7 @@ public class UploadersConfig : SettingsBase<UploadersConfig>
 }
 ```
 
-If uploader settings need to be configurable by user then in `ShareX.UploadersLib/Forms/UploadersConfigForm.cs` form create new tab for your uploader.
+If uploader settings need to be configurable by user then in `ShareX.UploadersLib/Forms/UploadersConfigForm.cs` form, create new tab for your uploader.
 
 ```C#
 public void LoadSettings(UploadersConfig uploadersConfig)
