@@ -9,7 +9,7 @@
 
 ## How to start translating?
 
-Best way would be to contact us using [web site](http://getsharex.com) contact form and after that using Hangouts (Google Talk) to contact further because probably you are going to have a lot of questions to ask when translating.
+Best way would be to contact us using [web site](http://getsharex.com) contact form and after that using Hangouts (Google Talk) or Steam to contact further because probably you are going to have a lot of questions to ask when translating.
 
 We are using [ResX Resource Manager](https://resxresourcemanager.codeplex.com/) Visual Studio extension when translating to other languages:
 
