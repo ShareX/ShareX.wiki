@@ -2,7 +2,6 @@
 
 * [How to upload images to Dropbox?](Dropbox)
 * [How to record screen with FFmpeg?](FFmpeg)
-* [How to capture webpage using browser?](Capture webpages using browser)
 * [How to use Custom Uploader?](Custom Uploader)
 
 ##Other stuff
