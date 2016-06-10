@@ -59,7 +59,7 @@ In region capture you can <kbd>right click</kbd> to open menu which you can sele
 * Added support to be able to drag file from main window list to Windows Explorer or any other software (Holding <kbd>Ctrl</kbd> while dragging will copy URL or file path instead of file)
 * Added custom region hotkeys for "Screen recording" and "Screen recording (GIF)"
 * Added "Select region" button for custom region option in "Task settings, Capture tab", this custom region option is used with custom capture hotkeys
-* Added [Text to speech](https://en.wikipedia.org/wiki/Speech_synthesis) support for capture and task completed sounds in "Application settings -> Advanced tab"
+* Added [Text to speech](https://en.wikipedia.org/wiki/Speech_synthesis) support for capture and task completed sounds in "Task settings -> Advanced tab"
 * All picture boxes in ShareX will now show image size when hovered with cursor
 * Added `DisableUpload` setting to "Application settings, Advanced tab" which can disable uploading in whole application
 * Added `TrayTextMoreInfo` setting to "Application settings, Advanced tab" which shows version and build info in tray icon tooltip which can be handy if you are running multiple ShareX build in same time
