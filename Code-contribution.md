@@ -14,7 +14,7 @@ We are using [CodeMaid](http://www.codemaid.net/) for code formatting. You can i
 
 Best way to understand how to make a new uploader is by going through existing uploader classes and checking how these uploaders work. There are many example uploaders and you can probably copy & paste majority of codes from them when creating new uploader.
 
-In the interest of keeping the size of ShareX setup small and maintain performance of ShareX, utilization of large external libraries is discouraged. Pull requests will be assessed on a case-by-case base and in exceptional circumstances, pull request may be merged.
+In the interest of keeping the size of ShareX setup small and in order to maintain performance of ShareX, utilization of large external libraries is discouraged. Pull requests will be assessed on a case-by-case base and in exceptional circumstances, pull request may be merged.
 
 ---
 
