@@ -14,7 +14,7 @@ We are using [CodeMaid](http://www.codemaid.net/) for code formatting. You can i
 
 Best way to understand how to make a new uploader is by going through existing uploader classes and checking how these uploaders work. There are many example uploaders and you can probably copy & paste majority of codes from them when creating new uploader.
 
-In the interest of keeping the size of ShareX setup small and in order to maintain performance of ShareX, utilization of large external libraries is discouraged. Pull requests will be assessed on a case-by-case basis and in exceptional circumstances, pull request may be merged.
+In the interest of keeping the size of ShareX setup small and in order to maintain performance of ShareX, utilization of external libraries is discouraged. Pull requests will be assessed on a case-by-case basis and in exceptional circumstances, pull request may be merged.
 
 ---
 
@@ -64,6 +64,8 @@ namespace ShareX.UploadersLib.ImageUploaders
     {
         public override ImageDestination EnumValue { get; } = ImageDestination.Imgur;
 
+        public override Icon ServiceIcon => Resources.Imgur;
+
         public override bool CheckConfig(UploadersConfig config)
         {
             return config.ImgurAccountType == AccountType.Anonymous || OAuth2Info.CheckOAuth(config.ImgurOAuth2Info);
@@ -81,6 +83,8 @@ namespace ShareX.UploadersLib.ImageUploaders
                 UploadMethod = config.ImgurAccountType
             };
         }
+
+        public override TabPage GetUploadersConfigTabPage(UploadersConfigForm form) => form.tpImgur;
     }
 
     ...
@@ -94,9 +98,13 @@ namespace ShareX.UploadersLib.ImageUploaders
 
 `EnumValue` must be assigned so ShareX can know this service belongs to which uploader.
 
+[Optional] `ServiceIcon` or `ServiceImage` only required if you gonna have tab in uploaders config window. Add icon/image file to `ShareX.UploadersLib\Favicons` folder and add it to `ShareX.UploadersLib` project resources.
+
 `CheckConfig` function is used to check validation of config. For example if account type was user and if account info was empty then destination will be disabled in destinations menu.
 
 `CreateUploader` function is used by ShareX task system to initiate uploader class with config.
+
+[Optional] `GetUploadersConfigTabPage` function only required if you gonna have tab in uploaders config window. It will be used when user try to upload with missing or invalid account info then ShareX can open uploaders config window with current uploader tab selected.
 
 Both service class and uploader class should be in same file (Example: `Imgur.cs`) for consistency with other uploaders.
 
@@ -166,18 +174,5 @@ private void oauth2Imgur_ClearButtonClicked()
 private void oauth2Imgur_RefreshButtonClicked()
 {
     ImgurAuthRefresh();
-}
-```
-
-Also don't forget to add service icon file to `ShareX.UploadersLib\Favicons` folder and add it to `ShareX.UploadersLib` project resources. Then you can set icon of tab using this code:
-
-```C#
-private void FormSettings()
-{
-    ...
-
-    AddIconToTab(tpImgur, Resources.Imgur);
-
-    ...
 }
 ```
