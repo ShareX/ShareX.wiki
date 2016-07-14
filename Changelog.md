@@ -7,7 +7,7 @@ Note: Every release includes bug fixes. In most cases, these are not included in
 * Region capture related changes:
     * <kbd>Tab</kbd> key or <kbd>Mouse 4</kbd> button will swap between last region tool and last annotation tool
     * Redesigned `Task settings -> Region capture` tab to be more user friendly
-    * All mouse actions (except left click) will be configurable from `Task settings -> Region capture` that way you can get same behavior as old region capture. For example, right click to cancel capture.
+    * All mouse actions (except left click) will be configurable from `Task settings -> Region capture` that way you can get same behavior as old region capture; for example, right click to cancel capture
     * Removed `AnnotationEnabled` setting because you can now have full control on each mouse actions
     * Region capture will remember last used region tool and open with it selected
     * Last used annotation tool will be also remembered so that way when you swap tools it will select last used annotation tool
@@ -15,7 +15,7 @@ Note: Every release includes bug fixes. In most cases, these are not included in
     * Allow drawing info text near cursor when magnifier is not enabled
     * When creating region you can hold <kbd>Ctrl</kbd> key to change position of region
     * When region is selected <kbd>Ctrl</kbd> key will move region instead of <kbd>Shift</kbd> for consistency with region create moving
-    * Holding <kbd>Shift</kbd> will increase region resize or move speed to 10px
+    * Holding <kbd>Shift</kbd> will increase region resize or move speed by 10px
     * Holding <kbd>Alt</kbd> will allow to resize region from bottom right instead of top left
     * [<kbd>Menu</kbd>](https://en.wikipedia.org/wiki/Menu_key) key will open options menu
     * Double clicking when multi region mode enabled won't close it when there is no region to be captured
@@ -26,7 +26,7 @@ Note: Every release includes bug fixes. In most cases, these are not included in
 * Added option to remember last drawing mode in Greenshot image editor settings window (by [@campbeb](https://github.com/campbeb))
 * Scale Greenshot image editor window size when icons are larger than default (by [@campbeb](https://github.com/campbeb))
 * Added option to maximize the Greenshot image editor window when it is larger than working area (by [@campbeb](https://github.com/campbeb))
-* SFTP upload: if file with same name is exist, truncate file before uploading
+* In [SFTP](https://en.wikipedia.org/wiki/SSH_File_Transfer_Protocol) upload if file with same name is exist, truncate file before uploading
 * `After capture tasks -> Show file in explorer` and in other places where folder need to be opened with file, it will use already open Windows Explorer window instead of re opening new one (by [@dannoe](https://github.com/dannoe))
 * Hotkey settings and quick task menu reset to default buttons will ask for confirmation (by [@dannoe](https://github.com/dannoe))
 * Implemented [Dropbox](https://www.dropbox.com) API v2
