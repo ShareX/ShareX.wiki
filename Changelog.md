@@ -2,6 +2,38 @@ Note: Every release includes bug fixes. In most cases, these are not included in
 
 ---
 
+[ShareX 11.1.0](https://github.com/ShareX/ShareX/releases/tag/v11.1.0) - 2016-07-14
+
+* Region capture related changes:
+    * <kbd>Tab</kbd> key or <kbd>Mouse 4</kbd> button will swap between last region tool and last annotation tool
+    * Redesigned `Task settings -> Region capture` tab to be more user friendly
+    * All mouse actions (except left click) will be configurable from `Task settings -> Region capture` that way you can get same behavior as old region capture. For example, right click to cancel capture.
+    * Removed `AnnotationEnabled` setting because you can now have full control on each mouse actions
+    * Region capture will remember last used region tool and open with it selected
+    * Last used annotation tool will be also remembered so that way when you swap tools it will select last used annotation tool
+    * When drawing tool is selected cursor will show border color and size, this is also useful to know is current tool is region rectangle or drawing rectangle
+    * Allow drawing info text near cursor when magnifier is not enabled
+    * When creating region you can hold <kbd>Ctrl</kbd> key to change position of region
+    * When region is selected <kbd>Ctrl</kbd> key will move region instead of <kbd>Shift</kbd> for consistency with region create moving
+    * Holding <kbd>Shift</kbd> will increase region resize or move speed to 10px
+    * Holding <kbd>Alt</kbd> will allow to resize region from bottom right instead of top left
+    * [<kbd>Menu</kbd>](https://en.wikipedia.org/wiki/Menu_key) key will open options menu
+    * Double clicking when multi region mode enabled won't close it when there is no region to be captured
+    * When creating region holding <kbd>Alt</kbd> key will more accurately and with better performance calculate close regions to snap
+    * Added previous `Region capture (Annotation)` back as hotkey only which will be called as `Region capture (Simple annotate)` in hotkey settings
+* Added [puush](https://puush.me) file uploader
+* Added Google Drive direct link option (by [@mihe](https://github.com/mihe))
+* Added option to remember last drawing mode in Greenshot image editor settings window (by [@campbeb](https://github.com/campbeb))
+* Scale Greenshot image editor window size when icons are larger than default (by [@campbeb](https://github.com/campbeb))
+* Added option to maximize the Greenshot image editor window when it is larger than working area (by [@campbeb](https://github.com/campbeb))
+* SFTP upload: if file with same name is exist, truncate file before uploading
+* `After capture tasks -> Show file in explorer` and in other places where folder need to be opened with file, it will use already open Windows Explorer window instead of re opening new one (by [@dannoe](https://github.com/dannoe))
+* Hotkey settings and quick task menu reset to default buttons will ask for confirmation (by [@dannoe](https://github.com/dannoe))
+* Implemented [Dropbox](https://www.dropbox.com) API v2
+* Option to use file extension for [Hastebin](http://hastebin.com) syntax highlighting
+
+---
+
 [ShareX 11.0.1](https://github.com/ShareX/ShareX/releases/tag/v11.0.1) - 2016-06-10
 
 * Added annotation support inside region capture.
