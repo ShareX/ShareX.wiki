@@ -2,7 +2,7 @@ Note: Every release includes bug fixes. In most cases, these are not included in
 
 ---
 
-[ShareX 11.1.0](https://github.com/ShareX/ShareX/releases/tag/v11.1.0) - 2016-07-14
+### [ShareX 11.1.0](https://github.com/ShareX/ShareX/releases/tag/v11.1.0) - 2016-07-14
 
 * Region capture related changes:
     * <kbd>Tab</kbd> key or <kbd>Mouse 4</kbd> button will swap between last region tool and last annotation tool
@@ -34,7 +34,7 @@ Note: Every release includes bug fixes. In most cases, these are not included in
 
 ---
 
-[ShareX 11.0.1](https://github.com/ShareX/ShareX/releases/tag/v11.0.1) - 2016-06-10
+### [ShareX 11.0.1](https://github.com/ShareX/ShareX/releases/tag/v11.0.1) - 2016-06-10
 
 * Added annotation support inside region capture.
 In region capture you can <kbd>right click</kbd> to open menu which you can select annotation tool, capture fullscreen/monitor or be able to change region capture options. You can use <kbd>middle click</kbd> to cancel capture.
@@ -111,7 +111,7 @@ In region capture you can <kbd>right click</kbd> to open menu which you can sele
 
 ---
 
-[ShareX 10.9.1](https://github.com/ShareX/ShareX/releases/tag/v10.9.1) - 2016-03-25
+### [ShareX 10.9.1](https://github.com/ShareX/ShareX/releases/tag/v10.9.1) - 2016-03-25
 
 * Removed [Copy](http://copy.com) file uploader because [service is discontinued](https://blog.barracuda.com/2016/02/01/message-from-gm-of-storage/)
 * Update [Greenshot image editor](https://github.com/greenshot/greenshot) to 1.2.9 version (by [@campbeb](https://github.com/campbeb))
@@ -124,7 +124,7 @@ In region capture you can <kbd>right click</kbd> to open menu which you can sele
 
 ---
 
-[ShareX 10.8.0](https://github.com/ShareX/ShareX/releases/tag/v10.8.0) - 2016-03-10
+### [ShareX 10.8.0](https://github.com/ShareX/ShareX/releases/tag/v10.8.0) - 2016-03-10
 
 * Added recent items support to main window list (You can disable this feature or change how many number of items to show from `Application settings window -> History tab`)
 * Added automatically assigned icons for quick task menu items
@@ -137,7 +137,7 @@ In region capture you can <kbd>right click</kbd> to open menu which you can sele
 
 ---
 
-[ShareX 10.7.0](https://github.com/ShareX/ShareX/releases/tag/v10.7.0) - 2016-02-21
+### [ShareX 10.7.0](https://github.com/ShareX/ShareX/releases/tag/v10.7.0) - 2016-02-21
 
 * Added "Show quick tasks menu" to after capture tasks which allows quickly selecting tasks with a customizable menu
 * Added "Export / Import" tab to "Application settings" window which allows exporting compressed backup of settings, history, logs and import them without requiring ShareX to restart
@@ -152,7 +152,7 @@ In region capture you can <kbd>right click</kbd> to open menu which you can sele
 
 ---
 
-[ShareX 10.6.1](https://github.com/ShareX/ShareX/releases/tag/v10.6.1) - 2016-01-18
+### [ShareX 10.6.1](https://github.com/ShareX/ShareX/releases/tag/v10.6.1) - 2016-01-18
 
 * In update notification window if user presses the "No" button then ShareX will not check for updates for another 24 hours
 * If the user has not changed previous default value of a window name pattern setting then it will be reset to the new default value which uses ```%pn``` (process name) instead of ```%t``` (window title); people who have already modified it won't be affected (you can always customize the file name via ```Task settings window -> File naming tab```)
@@ -162,7 +162,7 @@ In region capture you can <kbd>right click</kbd> to open menu which you can sele
 
 ---
 
-[ShareX 10.6.0](https://github.com/ShareX/ShareX/releases/tag/v10.6.0) - 2016-01-09
+### [ShareX 10.6.0](https://github.com/ShareX/ShareX/releases/tag/v10.6.0) - 2016-01-09
 
 * ShareX can automatically detect window where your cursor is during region capture and use that window title (%t) or process name (%pn) in file naming
 * Added [s-ul](https://s-ul.eu) file uploader (by [@corin12355](https://github.com/corin12355))
@@ -178,7 +178,7 @@ In region capture you can <kbd>right click</kbd> to open menu which you can sele
 
 ---
 
-[ShareX 10.5.0](https://github.com/ShareX/ShareX/releases/tag/v10.5.0) - 2015-12-07
+### [ShareX 10.5.0](https://github.com/ShareX/ShareX/releases/tag/v10.5.0) - 2015-12-07
 
 * Added [Streamable](https://streamable.com) video uploader support (by [@streamablevideo](https://github.com/streamablevideo) developers)
 * Moved "Show after capture window" and "Show before upload window" to "After capture tasks" menu in main window
@@ -196,7 +196,7 @@ In region capture you can <kbd>right click</kbd> to open menu which you can sele
 
 ---
 
-[ShareX 10.4.0](https://github.com/ShareX/ShareX/releases/tag/v10.4.0) - 2015-11-21
+### [ShareX 10.4.0](https://github.com/ShareX/ShareX/releases/tag/v10.4.0) - 2015-11-21
 
 * Added Russian language support (by [@L1Q](https://github.com/L1Q))
 * Added Vietnamese language support (by [@thanhpd](https://github.com/thanhpd))
@@ -225,7 +225,7 @@ In region capture you can <kbd>right click</kbd> to open menu which you can sele
 
 ---
 
-[ShareX 10.3.0](https://github.com/ShareX/ShareX/releases/tag/v10.3.0) - 2015-10-02
+### [ShareX 10.3.0](https://github.com/ShareX/ShareX/releases/tag/v10.3.0) - 2015-10-02
 
 * Added scrolling capture to Capture menu
 * Added image combiner to Tools menu
@@ -238,7 +238,7 @@ In region capture you can <kbd>right click</kbd> to open menu which you can sele
 
 ---
 
-[ShareX 10.2.5](https://github.com/ShareX/ShareX/releases/tag/v10.2.5) - 2015-09-18
+### [ShareX 10.2.5](https://github.com/ShareX/ShareX/releases/tag/v10.2.5) - 2015-09-18
 
 * Update notification window will be minimized in taskbar and flash instead of showing on screen when new update is available while ShareX is already open
 * Windows & Chrome related settings are moved to Application settings -> Integration tab
@@ -248,7 +248,7 @@ In region capture you can <kbd>right click</kbd> to open menu which you can sele
 
 ---
 
-[ShareX 10.2.0](https://github.com/ShareX/ShareX/releases/tag/v10.2.0) - 2015-09-05
+### [ShareX 10.2.0](https://github.com/ShareX/ShareX/releases/tag/v10.2.0) - 2015-09-05
 
 * Added Chrome extension support which will allow uploading selection text, image, video, audio using right click menu (Check "Application settings -> Chrome extension support" for instructions)
 * Added IRC client to tools menu
@@ -276,7 +276,7 @@ In region capture you can <kbd>right click</kbd> to open menu which you can sele
 
 ---
 
-[ShareX 10.1.0](https://github.com/ShareX/ShareX/releases/tag/v10.1.0) - 2015-08-02
+### [ShareX 10.1.0](https://github.com/ShareX/ShareX/releases/tag/v10.1.0) - 2015-08-02
 
 * Added "Portable mode" option to installer
 * Added [ShareX Greenlight](http://steamcommunity.com/sharedfiles/filedetails/?id=491692781) buttons to main window where you could vote to help us or just hide it permanently
@@ -295,7 +295,7 @@ In region capture you can <kbd>right click</kbd> to open menu which you can sele
 
 ---
 
-[ShareX 10.0.0](https://github.com/ShareX/ShareX/releases/tag/v10.0.0) - 2015-07-04
+### [ShareX 10.0.0](https://github.com/ShareX/ShareX/releases/tag/v10.0.0) - 2015-07-04
 
 * Added [FFmpeg](https://www.ffmpeg.org) GIF encoding support
 * Added GIF encoder setting in "Screen recorder" tab and it defaults to FFmpeg
@@ -319,7 +319,7 @@ In region capture you can <kbd>right click</kbd> to open menu which you can sele
 
 ---
 
-[ShareX 9.10.1](https://github.com/ShareX/ShareX/releases/tag/v9.10.1) - 2015-05-17
+### [ShareX 9.10.1](https://github.com/ShareX/ShareX/releases/tag/v9.10.1) - 2015-05-17
 
 * Added tips to region capture (<kbd>F1</kbd> key will hide/show it)
 * Region capture startup time improvement
@@ -339,7 +339,7 @@ In region capture you can <kbd>right click</kbd> to open menu which you can sele
 
 ---
 
-[ShareX 9.9.0](https://github.com/ShareX/ShareX/releases/tag/v9.9.0) - 2015-04-12
+### [ShareX 9.9.0](https://github.com/ShareX/ShareX/releases/tag/v9.9.0) - 2015-04-12
 
 * Added transparent rectangle capture (without freezing screen)
 * Added Korean translation (by [@123jimin](https://github.com/123jimin))
@@ -350,7 +350,7 @@ In region capture you can <kbd>right click</kbd> to open menu which you can sele
 
 ---
 
-[ShareX 9.8.0](https://github.com/ShareX/ShareX/releases/tag/v9.8.0) - 2015-03-11
+### [ShareX 9.8.0](https://github.com/ShareX/ShareX/releases/tag/v9.8.0) - 2015-03-11
 
 * Added [imgrush.com](https://imgrush.com) image uploader
 * Ability to choose image/text uploader via add/remove image/text extensions support
@@ -362,7 +362,7 @@ In region capture you can <kbd>right click</kbd> to open menu which you can sele
 
 ---
 
-[ShareX 9.7.0](https://github.com/ShareX/ShareX/releases/tag/v9.7.0) - 2015-02-11
+### [ShareX 9.7.0](https://github.com/ShareX/ShareX/releases/tag/v9.7.0) - 2015-02-11
 
 * Added [Lambda](http://lambda.sx) file uploader (by [@marcusant](https://github.com/marcusant))
 * Added recent links menu to tray menu
@@ -373,13 +373,13 @@ In region capture you can <kbd>right click</kbd> to open menu which you can sele
 
 ---
 
-[ShareX 9.6.1](https://github.com/ShareX/ShareX/releases/tag/v9.6.1) - 2015-01-21
+### [ShareX 9.6.1](https://github.com/ShareX/ShareX/releases/tag/v9.6.1) - 2015-01-21
 
 * Bug fixes
 
 ---
 
-[ShareX 9.6.0](https://github.com/ShareX/ShareX/releases/tag/v9.6.0) - 2015-01-19
+### [ShareX 9.6.0](https://github.com/ShareX/ShareX/releases/tag/v9.6.0) - 2015-01-19
 
 * Added German translation (by [@Starbug2](https://github.com/Starbug2))
 * Added French translation (by [@nwies](https://github.com/nwies))
@@ -390,7 +390,7 @@ In region capture you can <kbd>right click</kbd> to open menu which you can sele
 
 ---
 
-[ShareX 9.5.0](https://github.com/ShareX/ShareX/releases/tag/v9.5.0) - 2014-12-29
+### [ShareX 9.5.0](https://github.com/ShareX/ShareX/releases/tag/v9.5.0) - 2014-12-29
 
 * Added OneDrive file uploader
 * Application settings and Task settings windows tab navigation changed to a tree navigation
@@ -403,7 +403,7 @@ In region capture you can <kbd>right click</kbd> to open menu which you can sele
 
 ---
 
-[ShareX 9.4.2](https://github.com/ShareX/ShareX/releases/tag/v9.4.2) - 2014-11-28
+### [ShareX 9.4.2](https://github.com/ShareX/ShareX/releases/tag/v9.4.2) - 2014-11-28
 
 * Watermark setting will be disabled by default
 * Shape (Rectangle etc.) capture screen dimming can be disabled (by [@peppy](https://github.com/peppy))
@@ -413,14 +413,14 @@ In region capture you can <kbd>right click</kbd> to open menu which you can sele
 
 ---
 
-[ShareX 9.4.1](https://github.com/ShareX/ShareX/releases/tag/v9.4.1) - 2014-11-15
+### [ShareX 9.4.1](https://github.com/ShareX/ShareX/releases/tag/v9.4.1) - 2014-11-15
 
 * Added custom text support for text uploading
 * Added screen recording abort button which will stop and delete recorded video
 
 ---
 
-[ShareX 9.4.0](https://github.com/ShareX/ShareX/releases/tag/v9.4.0) - 2014-11-01
+### [ShareX 9.4.0](https://github.com/ShareX/ShareX/releases/tag/v9.4.0) - 2014-11-01
 
 * Added Turkish translation. [Help us translate ShareX to your language](Translation)
 * Added option to start recording by pressing Start button
@@ -438,14 +438,14 @@ In region capture you can <kbd>right click</kbd> to open menu which you can sele
 
 ---
 
-[ShareX 9.3.1](https://github.com/ShareX/ShareX/releases/tag/v9.3.1) - 2014-09-13
+### [ShareX 9.3.1](https://github.com/ShareX/ShareX/releases/tag/v9.3.1) - 2014-09-13
 
 * New task completed and error sounds
 * Rectangle (Objects) capture also will have region of window client areas
 
 ---
 
-[ShareX 9.3.0](https://github.com/ShareX/ShareX/releases/tag/v9.3.0) - 2014-09-10
+### [ShareX 9.3.0](https://github.com/ShareX/ShareX/releases/tag/v9.3.0) - 2014-09-10
 
 * Added custom gradient support to Image effects under "Draw text”
 * PushBullet updated to API v2 and is now listed also as a URL sharing service (by [@BallisticLingonberries](https://github.com/BallisticLingonberries))
@@ -472,7 +472,7 @@ In region capture you can <kbd>right click</kbd> to open menu which you can sele
 
 ---
 
-[ShareX 9.2.0](https://github.com/ShareX/ShareX/releases/tag/v9.2.0) - 2014-07-15
+### [ShareX 9.2.0](https://github.com/ShareX/ShareX/releases/tag/v9.2.0) - 2014-07-15
 
 * Main window menu changes to simplify UI
 * Automatic show/hide image preview in main window
@@ -494,7 +494,7 @@ In region capture you can <kbd>right click</kbd> to open menu which you can sele
 
 ---
 
-[ShareX 9.1.0](https://github.com/ShareX/ShareX/releases/tag/v9.1.0) - 2014-06-11
+### [ShareX 9.1.0](https://github.com/ShareX/ShareX/releases/tag/v9.1.0) - 2014-06-11
 
 * ShareX now uses .NET Framework 4.0, which the installer automatically downloads and installs if needed
 * Switched to OAuth 2.0 for Dropbox, which means you need to re-authenticate
@@ -516,7 +516,7 @@ In region capture you can <kbd>right click</kbd> to open menu which you can sele
 
 ---
 
-[ShareX 9.0.0](https://github.com/ShareX/ShareX/releases/tag/v9.0.0) - 2014-05-16
+### [ShareX 9.0.0](https://github.com/ShareX/ShareX/releases/tag/v9.0.0) - 2014-05-16
 
 * Capture screen recordings with audio using FFmpeg
 * Capture screen recordings using Video Compression Manager (VCM) via Video for Windows (VfW) encoders
@@ -528,7 +528,7 @@ In region capture you can <kbd>right click</kbd> to open menu which you can sele
 
 ---
 
-[ShareX 8.8.0](https://github.com/ShareX/ShareX/releases/tag/v8.8.0) - 2014-05-01
+### [ShareX 8.8.0](https://github.com/ShareX/ShareX/releases/tag/v8.8.0) - 2014-05-01
 
 * Box 2.0 API support
 * Added new After Capture task: Save thumbnail to file
@@ -541,13 +541,13 @@ In region capture you can <kbd>right click</kbd> to open menu which you can sele
 
 ---
 
-[ShareX 8.7.1](https://github.com/ShareX/ShareX/releases/tag/v8.7.1) - 2014-04-09
+### [ShareX 8.7.1](https://github.com/ShareX/ShareX/releases/tag/v8.7.1) - 2014-04-09
 
 * Bug fixes
 
 ---
 
-[ShareX 8.7.0](https://github.com/ShareX/ShareX/releases/tag/v8.7.0) - 2014-04-09
+### [ShareX 8.7.0](https://github.com/ShareX/ShareX/releases/tag/v8.7.0) - 2014-04-09
 
 * Added drag-and-drop window support
 * Toast notification window click actions
@@ -560,14 +560,14 @@ In region capture you can <kbd>right click</kbd> to open menu which you can sele
 
 ---
 
-[ShareX 8.6.1](https://github.com/ShareX/ShareX/releases/tag/v8.6.1) - 2014-03-19
+### [ShareX 8.6.1](https://github.com/ShareX/ShareX/releases/tag/v8.6.1) - 2014-03-19
 
 * Added support for public access to Google Drive links
 * Bug fixes
 
 ---
 
-[ShareX 8.6.0](https://github.com/ShareX/ShareX/releases/tag/v8.6.0) - 2014-03-18
+### [ShareX 8.6.0](https://github.com/ShareX/ShareX/releases/tag/v8.6.0) - 2014-03-18
 
 * New file operations wizard if file exists
 * Image and text destinations can have different file uploaders
@@ -578,7 +578,7 @@ In region capture you can <kbd>right click</kbd> to open menu which you can sele
 
 ---
 
-[ShareX 8.5.0](https://github.com/ShareX/ShareX/releases/tag/v8.5.0) - 2014-01-13
+### [ShareX 8.5.0](https://github.com/ShareX/ShareX/releases/tag/v8.5.0) - 2014-01-13
  
 * Updated ImageShack uploader to support their latest API
 * Added MediaCrush image uploader support (by [@SirCmpwn](https://github.com/SirCmpwn))
@@ -589,7 +589,7 @@ In region capture you can <kbd>right click</kbd> to open menu which you can sele
 
 ---
 
-[ShareX 8.4.1](https://github.com/ShareX/ShareX/releases/tag/v8.4.1) - 2013-12-05
+### [ShareX 8.4.1](https://github.com/ShareX/ShareX/releases/tag/v8.4.1) - 2013-12-05
 
 If you are using ShareX 8.4.0, please manually download and install this version. Auto-updater will not automatically update to this version from ShareX 8.4.0. All other previous versions of ShareX are unaffected. 
 
@@ -601,7 +601,7 @@ If you are using ShareX 8.4.0, please manually download and install this version
 
 ---
 
-[ShareX 8.4.0](https://github.com/ShareX/ShareX/releases/tag/v8.4.0) - 2013-11-20
+### [ShareX 8.4.0](https://github.com/ShareX/ShareX/releases/tag/v8.4.0) - 2013-11-20
 
 This update is focused on performance improvements and features additions to image effects and watermark. These changes break backward compatibility. Therefore image effects and watermark settings will be reset.
 
@@ -618,7 +618,7 @@ This update is focused on performance improvements and features additions to ima
 
 ---
 
-[ShareX 8.3.0.747](https://github.com/ShareX/ShareX/releases/tag/v8.3.0) - 2013-11-02
+### [ShareX 8.3.0.747](https://github.com/ShareX/ShareX/releases/tag/v8.3.0) - 2013-11-02
 
 * Tray icon can now report progress percentage
 * Color picker improvements
@@ -628,7 +628,7 @@ This update is focused on performance improvements and features additions to ima
 
 ---
 
-ShareX 8.2.0.655 – 2013-09-26
+### ShareX 8.2.0.655 – 2013-09-26
 
 * Added folder indexer with support for text, HTML and XML
 * Option to change clipboard content format for wider software compatibility 
@@ -639,7 +639,7 @@ ShareX 8.2.0.655 – 2013-09-26
 
 ---
 
-ShareX 8.1.0.573 - 2013-09-04
+### ShareX 8.1.0.573 - 2013-09-04
 
 * Redesigned main configuration with simplified settings
 * Improved hotkey system to support all possible hotkey specific tasks 
@@ -649,7 +649,7 @@ ShareX 8.1.0.573 - 2013-09-04
 
 ---
 
-ShareX 8.0.0.463 - 2013-08-12
+### ShareX 8.0.0.463 - 2013-08-12
 
 * Ability to create custom hotkeys with task settings
 * Unlimited screen recorder support
@@ -661,7 +661,7 @@ ShareX 8.0.0.463 - 2013-08-12
 
 ---
 
-ShareX 7.0.0.350 - 2013-04-05
+### ShareX 7.0.0.350 - 2013-04-05
 
 * Added modified version of Greenshot image editor (After capture -> Annotate Image)
 * Imgur, Google URL Shortener and Picasa using OAuth 2.0 now (You need to re-authorize)
@@ -676,7 +676,7 @@ ShareX 7.0.0.350 - 2013-04-05
 
 ---
 
-ShareX 6.7.0.311 - 2013-03-19
+### ShareX 6.7.0.311 - 2013-03-19
 
 * Issues with arguments and custom uploaders fixed
 * Fixed screen capture issues with Custom DPI settings
@@ -687,7 +687,7 @@ ShareX 6.7.0.311 - 2013-03-19
 
 ---
 
-ShareX 6.6.2.293 - 2013-02-01
+### ShareX 6.6.2.293 - 2013-02-01
 
 * Fixed errors with screen recording
 * Added Name Formatting support for custom uploaders
@@ -698,13 +698,13 @@ ShareX 6.6.2.293 - 2013-02-01
 
 ---
 
-ShareX 6.6.1.283 - 2013-01-21
+### ShareX 6.6.1.283 - 2013-01-21
 
 * Reverted minimum system requirements to .NET 3.5 to support Windows XP
 
 ---
 
-ShareX 6.6.0.280 - 2013-01-20
+### ShareX 6.6.0.280 - 2013-01-20
 
 * Added Screenshot delay setting
 * Added Clipboard upload settings tab
@@ -716,7 +716,7 @@ ShareX 6.6.0.280 - 2013-01-20
 
 ---
 
-ShareX 6.5.0.248 - 2012-09-19
+### ShareX 6.5.0.248 - 2012-09-19
 
 * Use Delete key to remove items from main window
 * Added "Post capture tasks" window
@@ -732,7 +732,7 @@ ShareX 6.5.0.248 - 2012-09-19
 
 ---
 
-ShareX 6.4.0.220 - 2012-08-10
+### ShareX 6.4.0.220 - 2012-08-10
 
 * Shows Balloon Tip after capture
 * Added Picasa image uploader
@@ -741,7 +741,7 @@ ShareX 6.4.0.220 - 2012-08-10
 
 ---
 
-ShareX 6.3.0.212 - 2012-08-03
+### ShareX 6.3.0.212 - 2012-08-03
 
 * Added new hotkeys to main window, history, image history: <kbd>Enter</kbd> = Open URL, <kbd>Ctrl + Enter</kbd> = Open file, <kbd>Ctrl + C</kbd> = Copy URL, <kbd>F5</kbd> = Refresh
 * Added separate name format for active window capture
@@ -757,7 +757,7 @@ ShareX 6.3.0.212 - 2012-08-03
 
 ---
 
-ShareX 6.2.0.195 - 2012-07-15
+### ShareX 6.2.0.195 - 2012-07-15
 
 * Added watch folder tab to settings for auto uploading newly created files in these folders
 * Added screen color picker to tools section
@@ -768,7 +768,7 @@ ShareX 6.2.0.195 - 2012-07-15
 
 ---
 
-ShareX 6.1.0.180 - 2012-06-23
+### ShareX 6.1.0.180 - 2012-06-23
 
 * Added support for sharing via social networking services initially with Twitter
 * After capture tasks and After upload tasks are configurable from the main window or tray menu
@@ -779,7 +779,7 @@ ShareX 6.1.0.180 - 2012-06-23
 
 ---
 
-ShareX 6.0.0.161 - 2012-06-09
+### ShareX 6.0.0.161 - 2012-06-09
 
 * Improved right click menu to include more open/copy options
 * Added support to preview image in the main window
@@ -796,7 +796,7 @@ ShareX 6.0.0.161 - 2012-06-09
 
 ---
 
-ZUploader 5.5.0 - 2012-03-07
+### ZUploader 5.5.0 - 2012-03-07
 
 * 5.5.0 Added Email as file uploader
 * 5.4.1 Clipboard upload auto detects URL and shortens it
@@ -809,7 +809,7 @@ ZUploader 5.5.0 - 2012-03-07
 
 ---
 
-ZUploader 5.0.0 - 2012-01-10
+### ZUploader 5.0.0 - 2012-01-10
 
 * 5.0.0 Added Window & Control capture support to shape captures
 * 4.9.0 Added new post-capture option: save screenshots to file
@@ -817,7 +817,7 @@ ZUploader 5.0.0 - 2012-01-10
 
 ---
 
-ZUploader 4.7.2 - 2011-10-31
+### ZUploader 4.7.2 - 2011-10-31
 
 * 4.7.2 Supported image/text/file based FTP destinations
 * 4.7.1 Added camera sound when capture is made
@@ -825,14 +825,14 @@ ZUploader 4.7.2 - 2011-10-31
 
 ---
 
-ZUploader 4.6.0 - 2011-10-07
+### ZUploader 4.6.0 - 2011-10-07
 
 * 4.6.0 Added Hotkeys support
 * 4.5.0 Added support to capture window from a list of windows
 
 ---
 
-ZUploader 4.4.0 - 2011-09-27
+### ZUploader 4.4.0 - 2011-09-27
 
 * 4.4.0 Added support to capture shapes to Clipboard
 * 4.3.0 Added Minus uploader support
@@ -843,7 +843,7 @@ ZUploader 4.4.0 - 2011-09-27
 
 ---
 
-ZUploader 3.12 - 2011-05-28
+### ZUploader 3.12 - 2011-05-28
 
 * 3.12 Plugin system to perform Crop Shot and Entire Screen capture
 * 3.11 New Uploaders Configuration window to setup user accounts
@@ -852,14 +852,14 @@ ZUploader 3.12 - 2011-05-28
 
 ---
 
-ZUploader 3.8 - 2011-01-02
+### ZUploader 3.8 - 2011-01-02
 
 * 3.8 - Added ClipboardUpload hotkey <kbd>Ctrl + Page up</kbd>
 * 3.7 - Added upload queue system to limit simultaneous uploads
 
 ---
 
-ZUploader 3.6 - 2010-12-15
+### ZUploader 3.6 - 2010-12-15
 
 * 3.6 - Added buffer size setting to improve upload speed
 * 3.5 - Added support to copy multiple URLs in history form
@@ -883,22 +883,22 @@ ZUploader 3.6 - 2010-12-15
 
 ---
 
-ZUploader 1.2 - 2010-05-13
+### ZUploader 1.2 - 2010-05-13
 
 * 1.2 - Added support for Shell Extension "Upload using ZUploader"
 
 ---
 
-ZUploader 1.1 - 2010-04-06
+### ZUploader 1.1 - 2010-04-06
 
 * 1.1 - Reconfigured UI, Added proxy support
 
 ---
 
-ZUploader 1.0 - 2010-03-28
+### ZUploader 1.0 - 2010-03-28
 
 * 1.0 - Initial version
 
 ---
 
-[ZScreen 1.0 (2007-08-22) to 4.9 (2012-03-08)](https://raw.githubusercontent.com/ShareX/ZScreen_Google_Code/master/ZScreenLib/Documents/VersionHistory.txt)
+### [ZScreen 1.0 (2007-08-22) to 4.9 (2012-03-08)](https://raw.githubusercontent.com/ShareX/ZScreen_Google_Code/master/ZScreenLib/Documents/VersionHistory.txt)
