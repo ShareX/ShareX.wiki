@@ -2,6 +2,38 @@ Note: Every release includes bug fixes. In most cases, these are not included in
 
 ---
 
+### [ShareX 11.2.0](https://github.com/ShareX/ShareX/releases/tag/v11.2.0) - 2016-08-19
+
+* Added option to check for pre-releases in `Application settings window`. Future updates will initially release as pre-release and if release is stable enough, it will be released to rest of people
+* Region capture (<kbd>Ctrl + Printscreen</kbd>) related changes:
+    * Added freehand drawing tool
+    * Added freehand region tool
+    * When drawing with freehand you can hold <kbd>Shift</kbd> to draw direct lines which will work like polygon capture
+    * Also you can hold <kbd>Ctrl</kbd> while drawing to move entire freehand shape
+    * After shape is created in freehand region, node will be shown at last point which you can drag it to continue drawing
+    * When region capture opened show current region type at top momentarily
+    * Removed freehand & polygon capture from capture menu because region capture has better version of it now
+    * Pressing <kbd>Ctrl + Z</kbd> will undo shape additions (So you can hold it to remove all previously added shapes)
+    * After any shape is created <kbd>Arrow keys</kbd> will resize from bottom right instead of top left, you can hold <kbd>Alt</kbd> to resize from top left
+    * Support using <kbd>W, A, S, D</kbd> keys to move or resize shapes
+    * When dragging resize nodes, node will center to cursor position that way magnifier can point exact pixel at corner
+    * <kbd>Q</kbd> key will swap between multi region mode and quick region mode
+    * For non rectangle shape regions output will be cut with anti aliasing
+    * When <kbd>right click</kbd> before open options menu select shape under cursor
+    * Note: If you have low [FPS](https://en.wikipedia.org/wiki/Frame_rate) then hiding tips with <kbd>F1</kbd> will increase FPS greatly because text rendering every frame is costly
+* Allow reordering hotkeys in `Hotkey settings window`
+* ShareX main window: Added "Download" button to task right click menu for tasks which have file URL
+* Added [transfer.sh](https://transfer.sh) file uploader
+* `Task settings -> Image tab`: Added auto use JPEG image format option instead of previous `Image Format 2` option
+* ShareX will save temporary files to `Temp/ShareX` folder and clean this folder on startup
+* Removed anonymous upload support from [lithi.io](https://lithi.io) (by [@lithium720](https://github.com/lithium720))
+* Added abort screen recording hotkey
+* Screen color picker format option moved to `Task settings -> Tools tab` from `Advanced tab` and have popup to show all formats (If you are using custom value for this setting you need to reconfigure it)
+* Screen color picker: `$hex` format will be lowercase and `$HEX` will output uppercase hexadecimal color info
+* Update [OCR.Space](http://ocr.space) to use new NA API endpoints
+
+---
+
 ### [ShareX 11.1.0](https://github.com/ShareX/ShareX/releases/tag/v11.1.0) - 2016-07-14
 
 * Region capture related changes:
