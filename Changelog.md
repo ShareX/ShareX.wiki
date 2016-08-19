@@ -1,3 +1,5 @@
+Due to a technical error in the previous release (v11.1.0), this release will not be available via auto-update for those who have installed v11.1.0. This error will be fixed in v11.2.1.
+
 Note: Every release includes bug fixes. In most cases, these are not included in the changelog.
 
 ---
