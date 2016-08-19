@@ -1,8 +1,8 @@
-Note: Every release includes bug fixes. In most cases, these are not included in the changelog.
+### Due to a bug in the previous release (v11.1.0) clicking "Yes" in the auto update message box does not start the update process. Please click "About..." from the main window and [click the update link at the top](http://i.imgur.com/7qH6X1f.png) to start the update process. We are sorry for the inconvenience.
 
 ---
 
-### [ShareX 11.2.0](https://github.com/ShareX/ShareX/releases/tag/v11.2.0) - 2016-08-19
+### [ShareX 11.2.1](https://github.com/ShareX/ShareX/releases/tag/v11.2.1) - 2016-08-19
 
 * Added option to check for pre-releases in `Application settings window`. Future updates will initially release as pre-release and if release is stable enough, it will be released to rest of people
 * Region capture (<kbd>Ctrl + Printscreen</kbd>) related changes:
@@ -934,3 +934,7 @@ This update is focused on performance improvements and features additions to ima
 ---
 
 ### [ZScreen 1.0 (2007-08-22) to 4.9 (2012-03-08)](https://raw.githubusercontent.com/ShareX/ZScreen_Google_Code/master/ZScreenLib/Documents/VersionHistory.txt)
+
+---
+
+Note: Every release includes bug fixes. In most cases, these are not included in the changelog.
