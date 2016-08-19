@@ -1,4 +1,6 @@
-### Due to a bug in the previous release (v11.1.0) clicking "Yes" in the auto update message box does not start the update process. Please click "About..." from the main window and [click the update link at the top](http://i.imgur.com/7qH6X1f.png) to start the update process. We are sorry for the inconvenience.
+### Due to a bug in the previous release (v11.1.0) clicking "Yes" in the auto update message box does not start the update process. Please click "About..." from the main window and click the update link at the top to start the update process. We are sorry for the inconvenience.
+
+![](http://i.imgur.com/7qH6X1f.png)
 
 ---
 
