@@ -4,6 +4,34 @@
 
 ---
 
+### [ShareX 11.3.0](https://github.com/ShareX/ShareX/releases/tag/v11.3.0) - 2016-09-28
+
+* Region capture related changes:
+    * Added speech balloon drawing tool which works similar to text drawing tool but have moveable tail
+    * Added image drawing tool so now you can select image from file dialog
+    * Added support to paste image or text using <kbd>Ctrl + V</kbd> key
+    * Allow region capture right click menu to be closed by right clicking inside region capture window
+    * Using rounded cap for line/arrow drawing
+    * All region capture related tasks (screen color picker, ruler, screen record region selection etc.) will use currently configured region capture options such as magnifier, crosshair, snap size etc.
+    * In text drawing tool, rectangle will be automatically resized according to initial text size so no need to drag rectangle when adding text anymore
+    * Added corner radius setting to text drawing
+    * In text input window, pressing <kbd>Ctrl + Enter</kbd> will close window
+    * In text input window, if a non-existent font was selected, automatically default to Arial font
+    * Swapped <kbd>Mouse wheel</kbd> tool changing keybind with <kbd>Ctrl + Mouse wheel</kbd> magnifier zoom changing keybind, otherwise people can change tool accidentally; so <kbd>Mouse wheel</kbd> will only change magnifier size now which will be less problematic than changing tool accidentally
+    * Change pixel offset mode dynamically depending on pen size to draw line, rounded rectangle etc. aligned to exact pixels to avoid blurry lines
+    * Removed `Region capture (Simple annotate)` hotkey because now current region capture have all features of old region capture annotate window
+* Using [AppVeyor](https://www.appveyor.com) build server to compile and build ShareX setup/portable files and release them automatically without any user interaction that way it will increase security of our releases
+* Added experimental setting to use ShareX region capture to annotate images instead of using Greenshot image editor (In "Task settings -> Advanced tab -> UseShareXForAnnotation")
+* Added [Uplea](https://uplea.com) file uploader (by [@osfancy](https://github.com/osfancy))
+* Added secondary screenshot path location option for situations where primary custom screenshot path is unavailable (In "Application settings -> Advanced tab -> CustomScreenshotsPath2")
+* Added transparent button to color picker dialog
+* Removed [up1.ca](https://up1.ca) file uploader because service is down now
+* In image file dialog not allow non image file types to be selected
+* Updated [DreamObjects](https://www.dreamhost.com/cloud/storage/) endpoint
+* Returned [SSH.NET](https://github.com/sshnet/SSH.NET) library to previous version until buffer related issue fix is released
+
+---
+
 ### [ShareX 11.2.1](https://github.com/ShareX/ShareX/releases/tag/v11.2.1) - 2016-08-19
 
 * Added option to check for pre-releases in `Application settings window`. Future updates will initially release as pre-release and if release is stable enough, it will be released to rest of people
