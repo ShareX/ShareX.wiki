@@ -1,4 +1,4 @@
-### Due to a bug in the previous release (v11.1.0) clicking "Yes" in the auto update message box does not start the update process. Please click "About..." from the main window and click the update link at the top to start the update process. We are sorry for the inconvenience.
+#### Due to a bug in the previous release (v11.1.0) clicking "Yes" in the auto update message box does not start the update process. Please click "About..." from the main window and click the update link at the top to start the update process. We are sorry for the inconvenience.
 
 ![](http://i.imgur.com/7qH6X1f.png)
 
@@ -35,7 +35,7 @@
 ### [ShareX 11.2.1](https://github.com/ShareX/ShareX/releases/tag/v11.2.1) - 2016-08-19
 
 * Added option to check for pre-releases in `Application settings window`. Future updates will initially release as pre-release and if release is stable enough, it will be released to rest of people
-* Region capture (<kbd>Ctrl + Printscreen</kbd>) related changes:
+* Region capture related changes:
     * Added freehand drawing tool
     * Added freehand region tool
     * When drawing with freehand you can hold <kbd>Shift</kbd> to draw direct lines which will work like polygon capture
