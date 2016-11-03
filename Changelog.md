@@ -1,6 +1,18 @@
-#### Due to a bug in the previous release (v11.1.0) clicking "Yes" in the auto update message box does not start the update process. Please click "About..." from the main window and click the update link at the top to start the update process. We are sorry for the inconvenience.
+Note: Every release includes bug fixes. In most cases, these are not included in the changelog.
 
-![](http://i.imgur.com/7qH6X1f.png)
+---
+
+### [ShareX 11.4.0](https://github.com/ShareX/ShareX/releases/tag/v11.4.0) - 2016-11-04
+
+* Region capture related changes:
+    * Added tools toolbar which will show up at top of the active monitor
+    * Removed right click tools menu because the newly added toolbar is more user friendly
+    * Right click will now cancel capture or remove the object under the cursor by default 
+    * Tips will also be hidden by default
+    * Added center node to line and arrow tools to allow drawing curved lines
+* Added destination filtering by file extension to be able to upload specific file types to the destination of choice (Task settings window -> Uploader filters tab)
+* Hidden background [UWP applications](https://en.wikipedia.org/wiki/Universal_Windows_Platform_apps) not included in the window list and region capture hover areas (by [@campbeb](https://github.com/campbeb))
+* Added file path parameter support to `-ImageEditor` CLI command (by [@ventzz](https://github.com/ventzz))
 
 ---
 
