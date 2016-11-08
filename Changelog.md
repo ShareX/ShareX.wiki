@@ -2,7 +2,7 @@ Note: Every release includes bug fixes. In most cases, these are not included in
 
 ---
 
-### [ShareX 11.4.0](https://github.com/ShareX/ShareX/releases/tag/v11.4.0) - 2016-11-04
+### [ShareX 11.4.1](https://github.com/ShareX/ShareX/releases/tag/v11.4.1) - 2016-11-09
 
 * Region capture related changes:
     * Added tools toolbar which will show up at top of the active monitor
