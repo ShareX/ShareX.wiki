@@ -976,7 +976,3 @@ This update is focused on performance improvements and features additions to ima
 ---
 
 ### [ZScreen 1.0 (2007-08-22) to 4.9 (2012-03-08)](https://raw.githubusercontent.com/ShareX/ZScreen_Google_Code/master/ZScreenLib/Documents/VersionHistory.txt)
-
----
-
-Note: Every release includes bug fixes. In most cases, these are not included in the changelog.
