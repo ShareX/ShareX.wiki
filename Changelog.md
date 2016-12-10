@@ -508,7 +508,7 @@ In region capture you can <kbd>right click</kbd> to open menu which you can sele
 * Automatically expand capture menu when you open the tray menu (You can disable it from: Application settings -> Advanced)
 * Image effects can be enabled/disable using checkboxes near effects
 * Added rounded corners & outline image effects
-* Added Hizli Resim image uploader
+* Added Hızlı Resim image uploader
 
 ---
 
