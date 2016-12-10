@@ -702,7 +702,7 @@ This update is focused on performance improvements and features additions to ima
 
 ---
 
-### ShareX 8.2.0.655 – 2013-09-26
+### ShareX 8.2.0.655 - 2013-09-26
 
 * Added folder indexer with support for text, HTML and XML
 * Option to change clipboard content format for wider software compatibility 
