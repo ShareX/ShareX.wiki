@@ -2,7 +2,6 @@
 * [Code contribution](https://getsharex.com/docs/code-contribution)
 * [Translation](https://getsharex.com/docs/translation)
 * [Command line arguments](https://getsharex.com/docs/command-line-arguments)
-* [FFmpeg options window](FFmpeg options)
 * [Custom uploaders](https://github.com/ShareX/CustomUploaders)
 * [How to use custom uploader?](https://getsharex.com/docs/custom-uploader)
 * [How to try dev builds?](https://getsharex.com/docs/dev-builds)
