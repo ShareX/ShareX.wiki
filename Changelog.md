@@ -1,1 +1,0 @@
-###Changelog moved to https://getsharex.com/changelog
