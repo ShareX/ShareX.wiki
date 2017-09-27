@@ -1,1 +1,0 @@
-###This document is moved to https://getsharex.com/docs/dev-builds
