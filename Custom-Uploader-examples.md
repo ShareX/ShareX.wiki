@@ -1,1 +1,0 @@
-###Custom uploaders moved to https://github.com/ShareX/CustomUploaders
